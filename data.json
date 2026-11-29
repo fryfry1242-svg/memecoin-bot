@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-28 18:42 UTC",
-  "scanned": 48,
-  "passed": 6,
+  "updated": "2026-11-29 00:04 UTC",
+  "scanned": 54,
+  "passed": 7,
   "rejection_reasons": {
-    "low liquidity": 37,
-    "low volume": 10,
-    "too new": 29,
-    "thin liquidity vs market cap": 19,
-    "few trades": 3
+    "low liquidity": 42,
+    "too new": 31,
+    "thin liquidity vs market cap": 15,
+    "low volume": 13,
+    "few trades": 4
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,14 +42,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.007219",
-      "liquidity_usd": 304123.26,
-      "volume_24h": 132569.02,
-      "change_24h": 3.14,
-      "trades_24h": 1430,
-      "age_hours": 1272,
+      "price_usd": "0.007271",
+      "liquidity_usd": 305306.1,
+      "volume_24h": 116953.52,
+      "change_24h": 12.9,
+      "trades_24h": 1146,
+      "age_hours": 1278,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 6804047,
+      "market_cap": 6852378,
       "strategies": [
         "baseline"
       ]
@@ -58,14 +58,14 @@
       "name": "The Bruhvengers",
       "symbol": "BRUH",
       "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "price_usd": "0.01235",
-      "liquidity_usd": 280333.32,
-      "volume_24h": 2024538.01,
-      "change_24h": 165,
-      "trades_24h": 12142,
-      "age_hours": 518,
+      "price_usd": "0.01266",
+      "liquidity_usd": 284072.72,
+      "volume_24h": 2127394.76,
+      "change_24h": 172,
+      "trades_24h": 12989,
+      "age_hours": 524,
       "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-      "market_cap": 12229647,
+      "market_cap": 12539056,
       "strategies": [
         "baseline"
       ]
@@ -74,14 +74,14 @@
       "name": "DogWifJob",
       "symbol": "JOB",
       "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "price_usd": "0.002558",
-      "liquidity_usd": 172497.86,
-      "volume_24h": 1142000.57,
-      "change_24h": 36.09,
-      "trades_24h": 17347,
-      "age_hours": 767,
+      "price_usd": "0.002708",
+      "liquidity_usd": 177756.11,
+      "volume_24h": 989498.11,
+      "change_24h": 10.35,
+      "trades_24h": 16465,
+      "age_hours": 773,
       "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-      "market_cap": 2492301,
+      "market_cap": 2638817,
       "strategies": [
         "baseline",
         "medium_risk"
@@ -91,30 +91,14 @@
       "name": "Rocket Raccoon",
       "symbol": "ROCKET",
       "address": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump",
-      "price_usd": "0.0007237",
-      "liquidity_usd": 80923.3,
-      "volume_24h": 27013.7,
-      "change_24h": -15.43,
-      "trades_24h": 92821,
-      "age_hours": 175,
+      "price_usd": "0.0005609",
+      "liquidity_usd": 70990.25,
+      "volume_24h": 51410.44,
+      "change_24h": -25.92,
+      "trades_24h": 94965,
+      "age_hours": 180,
       "url": "https://dexscreener.com/solana/9nlfujwrhgqyxkw2jukka1gjvtibxaty2ad4qrysckke",
-      "market_cap": 700293,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Mars",
-      "symbol": "MARS",
-      "address": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump",
-      "price_usd": "0.0001147",
-      "liquidity_usd": 35139.07,
-      "volume_24h": 150096.85,
-      "change_24h": 377,
-      "trades_24h": 3279,
-      "age_hours": 12136,
-      "url": "https://dexscreener.com/solana/9kzzpjwmvq71eruduyhmdirmbsvo1xxmb2tuk7ujxaim",
-      "market_cap": 114753,
+      "market_cap": 542809,
       "strategies": [
         "baseline"
       ]
@@ -123,14 +107,46 @@
       "name": "PumpMas",
       "symbol": "PumpMas",
       "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "price_usd": "0.0002218",
-      "liquidity_usd": 34279.33,
-      "volume_24h": 73862.26,
-      "change_24h": 52.23,
-      "trades_24h": 2160,
-      "age_hours": 334,
+      "price_usd": "0.0002454",
+      "liquidity_usd": 36142.29,
+      "volume_24h": 67544.58,
+      "change_24h": 29.92,
+      "trades_24h": 2099,
+      "age_hours": 339,
       "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
-      "market_cap": 208074,
+      "market_cap": 230146,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Mars",
+      "symbol": "MARS",
+      "address": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump",
+      "price_usd": "0.0001007",
+      "liquidity_usd": 32936.81,
+      "volume_24h": 164262.8,
+      "change_24h": 335,
+      "trades_24h": 3681,
+      "age_hours": 12141,
+      "url": "https://dexscreener.com/solana/9kzzpjwmvq71eruduyhmdirmbsvo1xxmb2tuk7ujxaim",
+      "market_cap": 100694,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Retarded Bitcoin",
+      "symbol": "BITGOIN",
+      "address": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+      "price_usd": "9580.95",
+      "liquidity_usd": 32191.74,
+      "volume_24h": 1006050.93,
+      "change_24h": -15.17,
+      "trades_24h": 21355,
+      "age_hours": 25,
+      "url": "https://dexscreener.com/solana/hfvpb5t7lznsxocprijajwxpaws7c7vjuorwnlorgreb",
+      "market_cap": 201198,
       "strategies": [
         "baseline"
       ]

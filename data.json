@@ -1,12 +1,13 @@
 {
-  "updated": "2026-11-29 22:49 UTC",
-  "scanned": 36,
-  "passed": 5,
+  "updated": "2026-11-30 03:58 UTC",
+  "scanned": 41,
+  "passed": 4,
   "rejection_reasons": {
-    "low liquidity": 31,
-    "too new": 24,
-    "thin liquidity vs market cap": 14,
-    "low volume": 5
+    "low liquidity": 33,
+    "low volume": 7,
+    "thin liquidity vs market cap": 19,
+    "too new": 27,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -38,66 +39,33 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.007123",
-      "liquidity_usd": 302381.96,
-      "volume_24h": 116043.14,
-      "change_24h": -2.35,
-      "trades_24h": 1147,
-      "age_hours": 1300,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 6713109,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Wojak ",
-      "symbol": "WOJAK",
-      "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-      "price_usd": "0.001560",
-      "liquidity_usd": 256876.02,
-      "volume_24h": 1348252.07,
-      "change_24h": 61.72,
-      "trades_24h": 20569,
-      "age_hours": 9386,
-      "url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
-      "market_cap": 1560327,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
       "name": "Steady",
       "symbol": "STEADY",
       "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-      "price_usd": "0.0005950",
-      "liquidity_usd": 109746.1,
-      "volume_24h": 883857.94,
-      "change_24h": 145,
-      "trades_24h": 14973,
-      "age_hours": 47,
+      "price_usd": "0.0006408",
+      "liquidity_usd": 114911.5,
+      "volume_24h": 827277.57,
+      "change_24h": 243,
+      "trades_24h": 13432,
+      "age_hours": 52,
       "url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
-      "market_cap": 592975,
+      "market_cap": 638585,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "PumpMas",
-      "symbol": "PumpMas",
-      "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "price_usd": "0.0002025",
-      "liquidity_usd": 32745.78,
-      "volume_24h": 38594.02,
-      "change_24h": -18.83,
-      "trades_24h": 1215,
-      "age_hours": 362,
-      "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
-      "market_cap": 189913,
+      "name": "MoonBoy",
+      "symbol": "MoonBoy",
+      "address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+      "price_usd": "0.0006443",
+      "liquidity_usd": 83760.13,
+      "volume_24h": 590621.49,
+      "change_24h": -40.57,
+      "trades_24h": 9690,
+      "age_hours": 55,
+      "url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1",
+      "market_cap": 643168,
       "strategies": [
         "baseline"
       ]
@@ -106,14 +74,30 @@
       "name": "XRP1000",
       "symbol": "XRP1000",
       "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "price_usd": "0.0001974",
-      "liquidity_usd": 31308.12,
-      "volume_24h": 264013.62,
-      "change_24h": 75.61,
-      "trades_24h": 10534,
-      "age_hours": 27,
+      "price_usd": "0.0002081",
+      "liquidity_usd": 32625.63,
+      "volume_24h": 254265.03,
+      "change_24h": 147,
+      "trades_24h": 11322,
+      "age_hours": 32,
       "url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
-      "market_cap": 197477,
+      "market_cap": 208174,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "PumpMas",
+      "symbol": "PumpMas",
+      "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "price_usd": "0.0001820",
+      "liquidity_usd": 31396.76,
+      "volume_24h": 51562.36,
+      "change_24h": -26.44,
+      "trades_24h": 1511,
+      "age_hours": 367,
+      "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
+      "market_cap": 170736,
       "strategies": [
         "baseline"
       ]

@@ -1,13 +1,14 @@
 {
-  "updated": "2026-11-30 03:58 UTC",
-  "scanned": 41,
-  "passed": 4,
+  "updated": "2026-11-30 15:12 UTC",
+  "scanned": 33,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 33,
-    "low volume": 7,
-    "thin liquidity vs market cap": 19,
-    "too new": 27,
-    "few trades": 1
+    "low liquidity": 28,
+    "too new": 21,
+    "thin liquidity vs market cap": 11,
+    "low volume": 8,
+    "few trades": 4,
+    "buys but no sells": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,33 +40,33 @@
   },
   "candidates": [
     {
-      "name": "Steady",
-      "symbol": "STEADY",
-      "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-      "price_usd": "0.0006408",
-      "liquidity_usd": 114911.5,
-      "volume_24h": 827277.57,
-      "change_24h": 243,
-      "trades_24h": 13432,
-      "age_hours": 52,
-      "url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
-      "market_cap": 638585,
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.006065",
+      "liquidity_usd": 279036.72,
+      "volume_24h": 161128.11,
+      "change_24h": -14.75,
+      "trades_24h": 1296,
+      "age_hours": 1317,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 5716232,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "MoonBoy",
-      "symbol": "MoonBoy",
-      "address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "price_usd": "0.0006443",
-      "liquidity_usd": 83760.13,
-      "volume_24h": 590621.49,
-      "change_24h": -40.57,
-      "trades_24h": 9690,
-      "age_hours": 55,
-      "url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1",
-      "market_cap": 643168,
+      "name": "AiDiglet",
+      "symbol": "DIGS",
+      "address": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+      "price_usd": "0.0002742",
+      "liquidity_usd": 65307.44,
+      "volume_24h": 516772.29,
+      "change_24h": 6.16,
+      "trades_24h": 26598,
+      "age_hours": 795,
+      "url": "https://dexscreener.com/solana/3mxdjdz1gae5hzic4dj4unldxj5dbcc9jssyq55mfykg",
+      "market_cap": 261501,
       "strategies": [
         "baseline"
       ]
@@ -74,30 +75,14 @@
       "name": "XRP1000",
       "symbol": "XRP1000",
       "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "price_usd": "0.0002081",
-      "liquidity_usd": 32625.63,
-      "volume_24h": 254265.03,
-      "change_24h": 147,
-      "trades_24h": 11322,
-      "age_hours": 32,
+      "price_usd": "0.0002065",
+      "liquidity_usd": 32388.99,
+      "volume_24h": 255813.2,
+      "change_24h": 26.58,
+      "trades_24h": 11432,
+      "age_hours": 43,
       "url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
-      "market_cap": 208174,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "PumpMas",
-      "symbol": "PumpMas",
-      "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "price_usd": "0.0001820",
-      "liquidity_usd": 31396.76,
-      "volume_24h": 51562.36,
-      "change_24h": -26.44,
-      "trades_24h": 1511,
-      "age_hours": 367,
-      "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
-      "market_cap": 170736,
+      "market_cap": 206548,
       "strategies": [
         "baseline"
       ]

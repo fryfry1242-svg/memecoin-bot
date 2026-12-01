@@ -1,14 +1,13 @@
 {
-  "updated": "2026-11-30 15:12 UTC",
-  "scanned": 33,
-  "passed": 3,
+  "updated": "2026-12-01 05:50 UTC",
+  "scanned": 43,
+  "passed": 9,
   "rejection_reasons": {
-    "low liquidity": 28,
-    "too new": 21,
-    "thin liquidity vs market cap": 11,
-    "low volume": 8,
-    "few trades": 4,
-    "buys but no sells": 1
+    "low liquidity": 31,
+    "too new": 25,
+    "thin liquidity vs market cap": 15,
+    "low volume": 4,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -40,33 +39,129 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.006065",
-      "liquidity_usd": 279036.72,
-      "volume_24h": 161128.11,
-      "change_24h": -14.75,
-      "trades_24h": 1296,
-      "age_hours": 1317,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 5716232,
+      "name": "The Bruhvengers",
+      "symbol": "BRUH",
+      "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+      "price_usd": "0.01240",
+      "liquidity_usd": 292217.57,
+      "volume_24h": 913722.18,
+      "change_24h": -40.73,
+      "trades_24h": 9646,
+      "age_hours": 577,
+      "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+      "market_cap": 12281441,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "AiDiglet",
-      "symbol": "DIGS",
-      "address": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
-      "price_usd": "0.0002742",
-      "liquidity_usd": 65307.44,
-      "volume_24h": 516772.29,
-      "change_24h": 6.16,
-      "trades_24h": 26598,
-      "age_hours": 795,
-      "url": "https://dexscreener.com/solana/3mxdjdz1gae5hzic4dj4unldxj5dbcc9jssyq55mfykg",
-      "market_cap": 261501,
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.006482",
+      "liquidity_usd": 288796.4,
+      "volume_24h": 177753.53,
+      "change_24h": 2.54,
+      "trades_24h": 1539,
+      "age_hours": 1331,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 6109035,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Steady",
+      "symbol": "STEADY",
+      "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+      "price_usd": "0.0004498",
+      "liquidity_usd": 99184.04,
+      "volume_24h": 392693.4,
+      "change_24h": -34.25,
+      "trades_24h": 5346,
+      "age_hours": 78,
+      "url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
+      "market_cap": 448287,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Groktimus",
+      "symbol": "GROKTIMUS",
+      "address": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+      "price_usd": "0.001202",
+      "liquidity_usd": 85089.92,
+      "volume_24h": 1667396.72,
+      "change_24h": 7.73,
+      "trades_24h": 212828,
+      "age_hours": 31,
+      "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
+      "market_cap": 1201991,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Jimmy Rustles",
+      "symbol": "JIMMY",
+      "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "price_usd": "0.0005939",
+      "liquidity_usd": 75112.96,
+      "volume_24h": 263364.79,
+      "change_24h": 13.6,
+      "trades_24h": 6011,
+      "age_hours": 177,
+      "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
+      "market_cap": 554619,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Winstoncoin",
+      "symbol": "WINSTON",
+      "address": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+      "price_usd": "0.0002445",
+      "liquidity_usd": 43972.51,
+      "volume_24h": 2898841.28,
+      "change_24h": 5230,
+      "trades_24h": 54780,
+      "age_hours": 89,
+      "url": "https://dexscreener.com/solana/aso1pdfe7jqwlt2vdt4ry1qwubitduqhwrwtsd2vv2ps",
+      "market_cap": 244124,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "xmas inu",
+      "symbol": "XMAS",
+      "address": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+      "price_usd": "0.0002330",
+      "liquidity_usd": 41458.37,
+      "volume_24h": 25297.01,
+      "change_24h": 180,
+      "trades_24h": 11218,
+      "age_hours": 297,
+      "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
+      "market_cap": 226558,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "PumpMas",
+      "symbol": "PumpMas",
+      "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "price_usd": "0.0002015",
+      "liquidity_usd": 33475.11,
+      "volume_24h": 37000.65,
+      "change_24h": 5.63,
+      "trades_24h": 1120,
+      "age_hours": 393,
+      "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
+      "market_cap": 188960,
       "strategies": [
         "baseline"
       ]
@@ -75,14 +170,14 @@
       "name": "XRP1000",
       "symbol": "XRP1000",
       "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "price_usd": "0.0002065",
-      "liquidity_usd": 32388.99,
-      "volume_24h": 255813.2,
-      "change_24h": 26.58,
-      "trades_24h": 11432,
-      "age_hours": 43,
+      "price_usd": "0.0001410",
+      "liquidity_usd": 27288.44,
+      "volume_24h": 213720.46,
+      "change_24h": -18.68,
+      "trades_24h": 10140,
+      "age_hours": 58,
       "url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
-      "market_cap": 206548,
+      "market_cap": 141040,
       "strategies": [
         "baseline"
       ]

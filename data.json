@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-02 23:19 UTC",
-  "scanned": 52,
-  "passed": 7,
+  "updated": "2026-12-03 22:14 UTC",
+  "scanned": 46,
+  "passed": 6,
   "rejection_reasons": {
-    "low liquidity": 42,
-    "low volume": 10,
-    "too new": 40,
-    "thin liquidity vs market cap": 20,
-    "few trades": 3
+    "low liquidity": 35,
+    "too new": 33,
+    "thin liquidity vs market cap": 15,
+    "low volume": 5,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,82 +39,50 @@
   },
   "candidates": [
     {
-      "name": "The Bruhvengers",
-      "symbol": "BRUH",
-      "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "price_usd": "0.008552",
-      "liquidity_usd": 241918.21,
-      "volume_24h": 1259065.87,
-      "change_24h": -8.82,
-      "trades_24h": 11616,
-      "age_hours": 619,
-      "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-      "market_cap": 8467801,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.004220",
-      "liquidity_usd": 233314.65,
-      "volume_24h": 262851.93,
-      "change_24h": -26.12,
-      "trades_24h": 2099,
-      "age_hours": 1373,
+      "price_usd": "0.004127",
+      "liquidity_usd": 231545.14,
+      "volume_24h": 405491.54,
+      "change_24h": -0.95,
+      "trades_24h": 2872,
+      "age_hours": 1396,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3977338,
+      "market_cap": 3889355,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
-      "name": "xmas inu",
-      "symbol": "XMAS",
-      "address": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "price_usd": "0.0003762",
-      "liquidity_usd": 53756.9,
-      "volume_24h": 149099.23,
-      "change_24h": -22.33,
-      "trades_24h": 7958,
-      "age_hours": 338,
-      "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
-      "market_cap": 365795,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "Funny Money",
       "symbol": "FUNNY",
       "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002431",
-      "liquidity_usd": 33765.26,
-      "volume_24h": 26964.41,
-      "change_24h": 8.7,
-      "trades_24h": 51733,
-      "age_hours": 33,
+      "price_usd": "0.0002919",
+      "liquidity_usd": 36909.68,
+      "volume_24h": 56921.09,
+      "change_24h": 25.87,
+      "trades_24h": 86176,
+      "age_hours": 56,
       "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "market_cap": 243180,
+      "market_cap": 291946,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Chadmas",
-      "symbol": "Chadmas",
-      "address": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
-      "price_usd": "0.0002300",
-      "liquidity_usd": 33152.21,
-      "volume_24h": 24096.4,
-      "change_24h": -0.17,
-      "trades_24h": 30427,
-      "age_hours": 65,
-      "url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
-      "market_cap": 230068,
+      "name": "BB84",
+      "symbol": "BB84",
+      "address": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+      "price_usd": "0.0001705",
+      "liquidity_usd": 35066.37,
+      "volume_24h": 103823.36,
+      "change_24h": 166,
+      "trades_24h": 2698,
+      "age_hours": 630,
+      "url": "https://dexscreener.com/solana/jdr2nlw1farffxugpz39xiz7mfwivqzd8zgxwd4ghery",
+      "market_cap": 170531,
       "strategies": [
         "baseline"
       ]
@@ -123,14 +91,14 @@
       "name": "PumpMas",
       "symbol": "PumpMas",
       "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "price_usd": "0.0001770",
-      "liquidity_usd": 30908.75,
-      "volume_24h": 16172.36,
-      "change_24h": -1.38,
-      "trades_24h": 543,
-      "age_hours": 434,
+      "price_usd": "0.0001454",
+      "liquidity_usd": 27765.58,
+      "volume_24h": 52278.22,
+      "change_24h": -26.18,
+      "trades_24h": 1261,
+      "age_hours": 457,
       "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
-      "market_cap": 166014,
+      "market_cap": 136373,
       "strategies": [
         "baseline"
       ]
@@ -139,14 +107,30 @@
       "name": "Naughty List",
       "symbol": "NAUGHTY",
       "address": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "price_usd": "0.0001950",
-      "liquidity_usd": 30241.91,
-      "volume_24h": 31496.38,
-      "change_24h": -14.57,
-      "trades_24h": 52301,
-      "age_hours": 48,
+      "price_usd": "0.0001588",
+      "liquidity_usd": 26998.11,
+      "volume_24h": 30072.23,
+      "change_24h": -18.98,
+      "trades_24h": 52150,
+      "age_hours": 71,
       "url": "https://dexscreener.com/solana/4rltazp37cxrx1lj5fo1gzn6vwf9pos8cwvmmbbjbubr",
-      "market_cap": 195017,
+      "market_cap": 158815,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Averages: Dumbsday",
+      "symbol": "DUMBSDAY",
+      "address": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q",
+      "price_usd": "0.00008789",
+      "liquidity_usd": 25056.93,
+      "volume_24h": 27358.13,
+      "change_24h": 56.7,
+      "trades_24h": 21286,
+      "age_hours": 118,
+      "url": "https://dexscreener.com/solana/5suxbhmcqutldyhzwntmab1ne1z5owa9iro4utpdkr6y",
+      "market_cap": 87900,
       "strategies": [
         "baseline"
       ]

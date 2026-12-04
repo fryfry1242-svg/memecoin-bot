@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-03 22:14 UTC",
-  "scanned": 46,
-  "passed": 6,
+  "updated": "2026-12-04 11:05 UTC",
+  "scanned": 42,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 35,
-    "too new": 33,
-    "thin liquidity vs market cap": 15,
-    "low volume": 5,
-    "few trades": 1
+    "low liquidity": 37,
+    "too new": 29,
+    "thin liquidity vs market cap": 16,
+    "low volume": 7,
+    "few trades": 2,
+    "buys but no sells": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,95 +43,47 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.004127",
-      "liquidity_usd": 231545.14,
-      "volume_24h": 405491.54,
-      "change_24h": -0.95,
-      "trades_24h": 2872,
-      "age_hours": 1396,
+      "price_usd": "0.003770",
+      "liquidity_usd": 221343.28,
+      "volume_24h": 190238.8,
+      "change_24h": 32.86,
+      "trades_24h": 1670,
+      "age_hours": 1409,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3889355,
+      "market_cap": 3553560,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
-      "name": "Funny Money",
-      "symbol": "FUNNY",
-      "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002919",
-      "liquidity_usd": 36909.68,
-      "volume_24h": 56921.09,
-      "change_24h": 25.87,
-      "trades_24h": 86176,
-      "age_hours": 56,
-      "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "market_cap": 291946,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "BB84",
       "symbol": "BB84",
       "address": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
-      "price_usd": "0.0001705",
-      "liquidity_usd": 35066.37,
-      "volume_24h": 103823.36,
-      "change_24h": 166,
-      "trades_24h": 2698,
-      "age_hours": 630,
+      "price_usd": "0.0002053",
+      "liquidity_usd": 38514.92,
+      "volume_24h": 66726.18,
+      "change_24h": -11.83,
+      "trades_24h": 5482,
+      "age_hours": 643,
       "url": "https://dexscreener.com/solana/jdr2nlw1farffxugpz39xiz7mfwivqzd8zgxwd4ghery",
-      "market_cap": 170531,
+      "market_cap": 205372,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "PumpMas",
-      "symbol": "PumpMas",
-      "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "price_usd": "0.0001454",
-      "liquidity_usd": 27765.58,
-      "volume_24h": 52278.22,
-      "change_24h": -26.18,
-      "trades_24h": 1261,
-      "age_hours": 457,
-      "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
-      "market_cap": 136373,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Naughty List",
-      "symbol": "NAUGHTY",
-      "address": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "price_usd": "0.0001588",
-      "liquidity_usd": 26998.11,
-      "volume_24h": 30072.23,
-      "change_24h": -18.98,
-      "trades_24h": 52150,
-      "age_hours": 71,
-      "url": "https://dexscreener.com/solana/4rltazp37cxrx1lj5fo1gzn6vwf9pos8cwvmmbbjbubr",
-      "market_cap": 158815,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Averages: Dumbsday",
-      "symbol": "DUMBSDAY",
-      "address": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q",
-      "price_usd": "0.00008789",
-      "liquidity_usd": 25056.93,
-      "volume_24h": 27358.13,
-      "change_24h": 56.7,
-      "trades_24h": 21286,
-      "age_hours": 118,
-      "url": "https://dexscreener.com/solana/5suxbhmcqutldyhzwntmab1ne1z5owa9iro4utpdkr6y",
-      "market_cap": 87900,
+      "name": "Funny Money",
+      "symbol": "FUNNY",
+      "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "price_usd": "0.0002299",
+      "liquidity_usd": 32055.36,
+      "volume_24h": 73253.04,
+      "change_24h": -31.11,
+      "trades_24h": 93561,
+      "age_hours": 68,
+      "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
+      "market_cap": 229935,
       "strategies": [
         "baseline"
       ]

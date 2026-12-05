@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05 02:06 UTC",
-  "scanned": 51,
-  "passed": 0,
+  "updated": "2026-12-05 10:42 UTC",
+  "scanned": 44,
+  "passed": 3,
   "rejection_reasons": {
-    "too new": 35,
-    "low liquidity": 48,
-    "thin liquidity vs market cap": 18,
-    "low volume": 9,
-    "few trades": 5
+    "low liquidity": 41,
+    "too new": 33,
+    "thin liquidity vs market cap": 13,
+    "low volume": 7,
+    "few trades": 4
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -37,5 +37,55 @@
       "24h volume at least 50% of liquidity (shows real trading)"
     ]
   },
-  "candidates": []
+  "candidates": [
+    {
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003256",
+      "liquidity_usd": 205913.25,
+      "volume_24h": 191825.87,
+      "change_24h": -15.11,
+      "trades_24h": 1446,
+      "age_hours": 1432,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3068749,
+      "strategies": [
+        "baseline",
+        "medium_risk"
+      ]
+    },
+    {
+      "name": "xmas inu",
+      "symbol": "XMAS",
+      "address": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+      "price_usd": "0.0009926",
+      "liquidity_usd": 88433.9,
+      "volume_24h": 287527.56,
+      "change_24h": 138,
+      "trades_24h": 7646,
+      "age_hours": 397,
+      "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
+      "market_cap": 964977,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Funny Money",
+      "symbol": "FUNNY",
+      "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "price_usd": "0.0002258",
+      "liquidity_usd": 29557.33,
+      "volume_24h": 51288.85,
+      "change_24h": -1.42,
+      "trades_24h": 54138,
+      "age_hours": 92,
+      "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
+      "market_cap": 225864,
+      "strategies": [
+        "baseline"
+      ]
+    }
+  ]
 }

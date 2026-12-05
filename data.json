@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04 19:43 UTC",
-  "scanned": 50,
-  "passed": 3,
+  "updated": "2026-12-05 02:06 UTC",
+  "scanned": 51,
+  "passed": 0,
   "rejection_reasons": {
-    "low liquidity": 44,
-    "low volume": 11,
-    "too new": 32,
-    "few trades": 4,
-    "thin liquidity vs market cap": 19
+    "too new": 35,
+    "low liquidity": 48,
+    "thin liquidity vs market cap": 18,
+    "low volume": 9,
+    "few trades": 5
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -37,56 +37,5 @@
       "24h volume at least 50% of liquidity (shows real trading)"
     ]
   },
-  "candidates": [
-    {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002994",
-      "liquidity_usd": 197074.37,
-      "volume_24h": 136797.68,
-      "change_24h": -26.14,
-      "trades_24h": 1288,
-      "age_hours": 1417,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2821627,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "The Bruhvengers",
-      "symbol": "BRUH",
-      "address": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "price_usd": "0.002480",
-      "liquidity_usd": 123700.28,
-      "volume_24h": 649567.51,
-      "change_24h": -64.05,
-      "trades_24h": 4735,
-      "age_hours": 663,
-      "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-      "market_cap": 2455941,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "Funny Money",
-      "symbol": "FUNNY",
-      "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002155",
-      "liquidity_usd": 30057.81,
-      "volume_24h": 70672.22,
-      "change_24h": -34.7,
-      "trades_24h": 91812,
-      "age_hours": 77,
-      "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "market_cap": 215571,
-      "strategies": [
-        "baseline"
-      ]
-    }
-  ]
+  "candidates": []
 }

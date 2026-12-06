@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-05 18:58 UTC",
-  "scanned": 39,
-  "passed": 5,
+  "updated": "2026-12-06 00:52 UTC",
+  "scanned": 46,
+  "passed": 4,
   "rejection_reasons": {
-    "low liquidity": 31,
-    "too new": 26,
-    "thin liquidity vs market cap": 12,
-    "low volume": 10,
-    "few trades": 4
+    "low liquidity": 42,
+    "too new": 33,
+    "thin liquidity vs market cap": 13,
+    "low volume": 7,
+    "unknown age": 1,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,50 +40,34 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002848",
-      "liquidity_usd": 192484.35,
-      "volume_24h": 179568.9,
-      "change_24h": -9.67,
-      "trades_24h": 1380,
-      "age_hours": 1440,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2684103,
+      "name": "xmas inu",
+      "symbol": "XMAS",
+      "address": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+      "price_usd": "0.001212",
+      "liquidity_usd": 98224.27,
+      "volume_24h": 254039.45,
+      "change_24h": 62.03,
+      "trades_24h": 6271,
+      "age_hours": 412,
+      "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
+      "market_cap": 1179074,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
-      "name": "xmas inu",
-      "symbol": "XMAS",
-      "address": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "price_usd": "0.0008075",
-      "liquidity_usd": 79713.43,
-      "volume_24h": 303681,
-      "change_24h": 122,
-      "trades_24h": 6584,
-      "age_hours": 406,
-      "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
-      "market_cap": 785035,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "MoonBoy",
       "symbol": "MoonBoy",
       "address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "price_usd": "0.0003763",
-      "liquidity_usd": 72891.94,
-      "volume_24h": 97748.61,
-      "change_24h": -27.05,
-      "trades_24h": 1457,
-      "age_hours": 190,
+      "price_usd": "0.0004044",
+      "liquidity_usd": 75640.36,
+      "volume_24h": 78491.84,
+      "change_24h": 5.84,
+      "trades_24h": 1275,
+      "age_hours": 196,
       "url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1",
-      "market_cap": 375705,
+      "market_cap": 403722,
       "strategies": [
         "baseline"
       ]
@@ -91,14 +76,14 @@
       "name": "OMNI",
       "symbol": "OMNI",
       "address": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump",
-      "price_usd": "0.0001912",
-      "liquidity_usd": 42388.07,
-      "volume_24h": 35443.22,
-      "change_24h": 39.32,
-      "trades_24h": 526,
-      "age_hours": 1536,
+      "price_usd": "0.0001615",
+      "liquidity_usd": 38921.41,
+      "volume_24h": 21722.27,
+      "change_24h": 16.72,
+      "trades_24h": 435,
+      "age_hours": 1542,
       "url": "https://dexscreener.com/solana/qvcymnis5qqjejrzpgbejnnkrqdnkhjttfk7v1xqu9d",
-      "market_cap": 181362,
+      "market_cap": 153170,
       "strategies": [
         "baseline"
       ]
@@ -107,14 +92,14 @@
       "name": "Funny Money",
       "symbol": "FUNNY",
       "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002300",
-      "liquidity_usd": 29567.35,
-      "volume_24h": 44230.34,
-      "change_24h": 7,
-      "trades_24h": 25836,
-      "age_hours": 100,
+      "price_usd": "0.0002726",
+      "liquidity_usd": 32656.84,
+      "volume_24h": 44520.94,
+      "change_24h": 31.32,
+      "trades_24h": 8991,
+      "age_hours": 106,
       "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "market_cap": 230087,
+      "market_cap": 272671,
       "strategies": [
         "baseline"
       ]

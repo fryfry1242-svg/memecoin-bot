@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-06 00:52 UTC",
-  "scanned": 46,
-  "passed": 4,
+  "updated": "2026-12-06 08:36 UTC",
+  "scanned": 38,
+  "passed": 2,
   "rejection_reasons": {
-    "low liquidity": 42,
-    "too new": 33,
-    "thin liquidity vs market cap": 13,
-    "low volume": 7,
-    "unknown age": 1,
-    "few trades": 1
+    "low liquidity": 34,
+    "too new": 29,
+    "thin liquidity vs market cap": 12,
+    "low volume": 6,
+    "few trades": 3,
+    "unknown age": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -40,50 +40,17 @@
   },
   "candidates": [
     {
-      "name": "xmas inu",
-      "symbol": "XMAS",
-      "address": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "price_usd": "0.001212",
-      "liquidity_usd": 98224.27,
-      "volume_24h": 254039.45,
-      "change_24h": 62.03,
-      "trades_24h": 6271,
-      "age_hours": 412,
-      "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
-      "market_cap": 1179074,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
       "name": "MoonBoy",
       "symbol": "MoonBoy",
       "address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "price_usd": "0.0004044",
-      "liquidity_usd": 75640.36,
-      "volume_24h": 78491.84,
-      "change_24h": 5.84,
-      "trades_24h": 1275,
-      "age_hours": 196,
+      "price_usd": "0.0004626",
+      "liquidity_usd": 81173.33,
+      "volume_24h": 76016.53,
+      "change_24h": 9.48,
+      "trades_24h": 1297,
+      "age_hours": 204,
       "url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1",
-      "market_cap": 403722,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "OMNI",
-      "symbol": "OMNI",
-      "address": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump",
-      "price_usd": "0.0001615",
-      "liquidity_usd": 38921.41,
-      "volume_24h": 21722.27,
-      "change_24h": 16.72,
-      "trades_24h": 435,
-      "age_hours": 1542,
-      "url": "https://dexscreener.com/solana/qvcymnis5qqjejrzpgbejnnkrqdnkhjttfk7v1xqu9d",
-      "market_cap": 153170,
+      "market_cap": 461863,
       "strategies": [
         "baseline"
       ]
@@ -92,14 +59,14 @@
       "name": "Funny Money",
       "symbol": "FUNNY",
       "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002726",
-      "liquidity_usd": 32656.84,
-      "volume_24h": 44520.94,
-      "change_24h": 31.32,
-      "trades_24h": 8991,
-      "age_hours": 106,
+      "price_usd": "0.0002772",
+      "liquidity_usd": 33457.17,
+      "volume_24h": 37222.49,
+      "change_24h": 21.43,
+      "trades_24h": 27245,
+      "age_hours": 114,
       "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "market_cap": 272671,
+      "market_cap": 277236,
       "strategies": [
         "baseline"
       ]

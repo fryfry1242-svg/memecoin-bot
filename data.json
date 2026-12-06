@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-06 08:36 UTC",
-  "scanned": 38,
-  "passed": 2,
+  "updated": "2026-12-06 17:28 UTC",
+  "scanned": 43,
+  "passed": 6,
   "rejection_reasons": {
-    "low liquidity": 34,
-    "too new": 29,
-    "thin liquidity vs market cap": 12,
-    "low volume": 6,
-    "few trades": 3,
-    "unknown age": 1
+    "low liquidity": 36,
+    "too new": 27,
+    "thin liquidity vs market cap": 15,
+    "low volume": 9,
+    "few trades": 4
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -40,17 +39,66 @@
   },
   "candidates": [
     {
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.004196",
+      "liquidity_usd": 234455.54,
+      "volume_24h": 128240.31,
+      "change_24h": 53.88,
+      "trades_24h": 1165,
+      "age_hours": 1463,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3954890,
+      "strategies": [
+        "baseline",
+        "medium_risk"
+      ]
+    },
+    {
+      "name": "Bumai",
+      "symbol": "BUMAI",
+      "address": "FgiAt79m1e5w8Akk25fxQSW2Vrf5UYieeprF1NKypump",
+      "price_usd": "0.007605",
+      "liquidity_usd": 181936.98,
+      "volume_24h": 25111.01,
+      "change_24h": 6.11,
+      "trades_24h": 198,
+      "age_hours": 287,
+      "url": "https://dexscreener.com/solana/49x9juxjlush94pi7pgpewbpk4redqg5thram7j3byrj",
+      "market_cap": 7374194,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Purple Bitcoin",
+      "symbol": "PBTC",
+      "address": "HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p",
+      "price_usd": "0.09928",
+      "liquidity_usd": 151681.32,
+      "volume_24h": 23842.31,
+      "change_24h": 15.69,
+      "trades_24h": 748,
+      "age_hours": 17566,
+      "url": "https://dexscreener.com/solana/ath32pblrupjq8ynuhqwajbgbbgprbrw2gzw5jdzxirr",
+      "market_cap": 1917608,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
       "name": "MoonBoy",
       "symbol": "MoonBoy",
       "address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "price_usd": "0.0004626",
-      "liquidity_usd": 81173.33,
-      "volume_24h": 76016.53,
-      "change_24h": 9.48,
-      "trades_24h": 1297,
-      "age_hours": 204,
+      "price_usd": "0.0004147",
+      "liquidity_usd": 77202.12,
+      "volume_24h": 76586.56,
+      "change_24h": 8.45,
+      "trades_24h": 1550,
+      "age_hours": 213,
       "url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1",
-      "market_cap": 461863,
+      "market_cap": 414039,
       "strategies": [
         "baseline"
       ]
@@ -59,14 +107,30 @@
       "name": "Funny Money",
       "symbol": "FUNNY",
       "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002772",
-      "liquidity_usd": 33457.17,
-      "volume_24h": 37222.49,
-      "change_24h": 21.43,
-      "trades_24h": 27245,
-      "age_hours": 114,
+      "price_usd": "0.0002653",
+      "liquidity_usd": 33482.46,
+      "volume_24h": 38246.56,
+      "change_24h": 16.53,
+      "trades_24h": 60482,
+      "age_hours": 123,
       "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "market_cap": 277236,
+      "market_cap": 265353,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "The Fold",
+      "symbol": "FOLD",
+      "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+      "price_usd": "0.0001315",
+      "liquidity_usd": 25986.41,
+      "volume_24h": 365791.59,
+      "change_24h": 197,
+      "trades_24h": 7515,
+      "age_hours": 132,
+      "url": "https://dexscreener.com/solana/7x13snkstbmhtwdgcsbhjhvnwwrkff3j1reqvrzvzh2y",
+      "market_cap": 131320,
       "strategies": [
         "baseline"
       ]

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-06 23:36 UTC",
+  "updated": "2026-12-07 04:39 UTC",
   "scanned": 45,
-  "passed": 3,
+  "passed": 1,
   "rejection_reasons": {
-    "low liquidity": 39,
-    "too new": 34,
-    "thin liquidity vs market cap": 13,
-    "low volume": 11,
-    "few trades": 2
+    "too new": 36,
+    "low liquidity": 36,
+    "thin liquidity vs market cap": 14,
+    "low volume": 9,
+    "few trades": 3
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,49 +39,17 @@
   },
   "candidates": [
     {
-      "name": "Purple Bitcoin",
-      "symbol": "PBTC",
-      "address": "HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p",
-      "price_usd": "0.09809",
-      "liquidity_usd": 149390.09,
-      "volume_24h": 23201.26,
-      "change_24h": 10.69,
-      "trades_24h": 738,
-      "age_hours": 17572,
-      "url": "https://dexscreener.com/solana/ath32pblrupjq8ynuhqwajbgbbgprbrw2gzw5jdzxirr",
-      "market_cap": 1894707,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Funny Money",
-      "symbol": "FUNNY",
-      "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002619",
-      "liquidity_usd": 32998.48,
-      "volume_24h": 45989.22,
-      "change_24h": 7.77,
-      "trades_24h": 80092,
-      "age_hours": 129,
-      "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-      "market_cap": 261913,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "The Fold",
-      "symbol": "FOLD",
-      "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
-      "price_usd": "0.0001777",
-      "liquidity_usd": 30232.06,
-      "volume_24h": 448694.07,
-      "change_24h": 278,
-      "trades_24h": 9137,
-      "age_hours": 139,
-      "url": "https://dexscreener.com/solana/7x13snkstbmhtwdgcsbhjhvnwwrkff3j1reqvrzvzh2y",
-      "market_cap": 177503,
+      "name": "So Did Jesus",
+      "symbol": "Jesus",
+      "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "price_usd": "0.0001131",
+      "liquidity_usd": 27769.29,
+      "volume_24h": 367768.35,
+      "change_24h": -60.05,
+      "trades_24h": 8985,
+      "age_hours": 71,
+      "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
+      "market_cap": 113030,
       "strategies": [
         "baseline"
       ]

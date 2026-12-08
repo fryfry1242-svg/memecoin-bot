@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-08 05:18 UTC",
-  "scanned": 39,
-  "passed": 0,
+  "updated": "2026-12-08 17:01 UTC",
+  "scanned": 36,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 36,
-    "too new": 31,
-    "thin liquidity vs market cap": 11,
-    "low volume": 6,
-    "buys but no sells": 1
+    "low liquidity": 30,
+    "too new": 30,
+    "thin liquidity vs market cap": 15,
+    "low volume": 5
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -37,5 +36,54 @@
       "24h volume at least 50% of liquidity (shows real trading)"
     ]
   },
-  "candidates": []
+  "candidates": [
+    {
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003439",
+      "liquidity_usd": 212340.08,
+      "volume_24h": 86435.2,
+      "change_24h": -13.24,
+      "trades_24h": 875,
+      "age_hours": 1511,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3241201,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "LC SHIB",
+      "symbol": "LC",
+      "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+      "price_usd": "0.0007527",
+      "liquidity_usd": 105218.42,
+      "volume_24h": 96691.22,
+      "change_24h": 20.51,
+      "trades_24h": 4317,
+      "age_hours": 16338,
+      "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
+      "market_cap": 706260,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Satoshi Inu",
+      "symbol": "SATINU",
+      "address": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+      "price_usd": "0.0002912",
+      "liquidity_usd": 38144.21,
+      "volume_24h": 1812682.98,
+      "change_24h": -90.46,
+      "trades_24h": 355704,
+      "age_hours": 36,
+      "url": "https://dexscreener.com/solana/eqpdoxhyagtupspyuxngxwyignkh1zifcvqcdjvqjh9k",
+      "market_cap": 291252,
+      "strategies": [
+        "baseline"
+      ]
+    }
+  ]
 }

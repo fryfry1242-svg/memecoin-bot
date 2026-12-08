@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-07 16:21 UTC",
-  "scanned": 35,
-  "passed": 2,
+  "updated": "2026-12-08 05:18 UTC",
+  "scanned": 39,
+  "passed": 0,
   "rejection_reasons": {
-    "low liquidity": 30,
-    "too new": 25,
-    "low volume": 8,
-    "thin liquidity vs market cap": 9
+    "low liquidity": 36,
+    "too new": 31,
+    "thin liquidity vs market cap": 11,
+    "low volume": 6,
+    "buys but no sells": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -36,38 +37,5 @@
       "24h volume at least 50% of liquidity (shows real trading)"
     ]
   },
-  "candidates": [
-    {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.004027",
-      "liquidity_usd": 229787.53,
-      "volume_24h": 100637.82,
-      "change_24h": -11.48,
-      "trades_24h": 906,
-      "age_hours": 1486,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3795276,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
-      "symbol": "Suzy",
-      "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-      "price_usd": "0.0004887",
-      "liquidity_usd": 52172.66,
-      "volume_24h": 237547.12,
-      "change_24h": 76.43,
-      "trades_24h": 4120,
-      "age_hours": 76,
-      "url": "https://dexscreener.com/solana/8j8pni7n269rfdxzywzkdqgdt24tfrz38lbu38oktwwq",
-      "market_cap": 488655,
-      "strategies": [
-        "baseline"
-      ]
-    }
-  ]
+  "candidates": []
 }

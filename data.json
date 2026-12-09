@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-08 17:01 UTC",
-  "scanned": 36,
-  "passed": 3,
+  "updated": "2026-12-09 02:37 UTC",
+  "scanned": 42,
+  "passed": 1,
   "rejection_reasons": {
-    "low liquidity": 30,
-    "too new": 30,
-    "thin liquidity vs market cap": 15,
-    "low volume": 5
+    "low liquidity": 36,
+    "too new": 34,
+    "thin liquidity vs market cap": 16,
+    "low volume": 6,
+    "few trades": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -38,49 +39,17 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003439",
-      "liquidity_usd": 212340.08,
-      "volume_24h": 86435.2,
-      "change_24h": -13.24,
-      "trades_24h": 875,
-      "age_hours": 1511,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3241201,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "LC SHIB",
-      "symbol": "LC",
-      "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-      "price_usd": "0.0007527",
-      "liquidity_usd": 105218.42,
-      "volume_24h": 96691.22,
-      "change_24h": 20.51,
-      "trades_24h": 4317,
-      "age_hours": 16338,
-      "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-      "market_cap": 706260,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Satoshi Inu",
-      "symbol": "SATINU",
-      "address": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
-      "price_usd": "0.0002912",
-      "liquidity_usd": 38144.21,
-      "volume_24h": 1812682.98,
-      "change_24h": -90.46,
-      "trades_24h": 355704,
-      "age_hours": 36,
-      "url": "https://dexscreener.com/solana/eqpdoxhyagtupspyuxngxwyignkh1zifcvqcdjvqjh9k",
-      "market_cap": 291252,
+      "name": "2027",
+      "symbol": "2027",
+      "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
+      "price_usd": "0.0001479",
+      "liquidity_usd": 25146.2,
+      "volume_24h": 47678.22,
+      "change_24h": 7.67,
+      "trades_24h": 1369,
+      "age_hours": 152,
+      "url": "https://dexscreener.com/solana/8qdwtmejzd89tch51apoqz4mthkwbxkvnbsne9d1yx7e",
+      "market_cap": 147667,
       "strategies": [
         "baseline"
       ]

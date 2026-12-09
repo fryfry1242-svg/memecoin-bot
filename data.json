@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09 02:37 UTC",
-  "scanned": 42,
-  "passed": 1,
+  "updated": "2026-12-09 15:31 UTC",
+  "scanned": 37,
+  "passed": 5,
   "rejection_reasons": {
-    "low liquidity": 36,
-    "too new": 34,
-    "thin liquidity vs market cap": 16,
-    "low volume": 6,
+    "low liquidity": 32,
+    "too new": 25,
+    "low volume": 5,
+    "thin liquidity vs market cap": 17,
     "few trades": 2
   },
   "rules": [
@@ -39,17 +39,83 @@
   },
   "candidates": [
     {
-      "name": "2027",
-      "symbol": "2027",
-      "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
-      "price_usd": "0.0001479",
-      "liquidity_usd": 25146.2,
-      "volume_24h": 47678.22,
-      "change_24h": 7.67,
-      "trades_24h": 1369,
-      "age_hours": 152,
-      "url": "https://dexscreener.com/solana/8qdwtmejzd89tch51apoqz4mthkwbxkvnbsne9d1yx7e",
-      "market_cap": 147667,
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003257",
+      "liquidity_usd": 206841.8,
+      "volume_24h": 129820.18,
+      "change_24h": -4.86,
+      "trades_24h": 1001,
+      "age_hours": 1533,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3069991,
+      "strategies": [
+        "baseline",
+        "medium_risk"
+      ]
+    },
+    {
+      "name": "LC SHIB",
+      "symbol": "LC",
+      "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+      "price_usd": "0.001171",
+      "liquidity_usd": 135756.26,
+      "volume_24h": 194020.05,
+      "change_24h": 71.16,
+      "trades_24h": 8037,
+      "age_hours": 16360,
+      "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
+      "market_cap": 1171240,
+      "strategies": [
+        "baseline",
+        "medium_risk"
+      ]
+    },
+    {
+      "name": "chomik",
+      "symbol": "chomik",
+      "address": "EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM",
+      "price_usd": "0.0002207",
+      "liquidity_usd": 40840.37,
+      "volume_24h": 140742.11,
+      "change_24h": 1823,
+      "trades_24h": 2833,
+      "age_hours": 13458,
+      "url": "https://dexscreener.com/solana/eymcwokyn9g8quqtcckpprsxaezxkchws2obafufului",
+      "market_cap": 219984,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Justice for Liang Jie Cai",
+      "symbol": "LIANG",
+      "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "price_usd": "0.0001848",
+      "liquidity_usd": 33047.34,
+      "volume_24h": 743937.07,
+      "change_24h": -56.76,
+      "trades_24h": 15591,
+      "age_hours": 158,
+      "url": "https://dexscreener.com/solana/j7slumcedcfbzixsjs2lzxnmhsw7na4ywkevlqyvhqvi",
+      "market_cap": 184802,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
+      "symbol": "Suzy",
+      "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "price_usd": "0.0001603",
+      "liquidity_usd": 30251.27,
+      "volume_24h": 101891.6,
+      "change_24h": -31.16,
+      "trades_24h": 2541,
+      "age_hours": 123,
+      "url": "https://dexscreener.com/solana/8j8pni7n269rfdxzywzkdqgdt24tfrz38lbu38oktwwq",
+      "market_cap": 160335,
       "strategies": [
         "baseline"
       ]

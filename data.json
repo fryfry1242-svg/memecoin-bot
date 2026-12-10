@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-09 15:31 UTC",
-  "scanned": 37,
+  "updated": "2026-12-10 05:56 UTC",
+  "scanned": 40,
   "passed": 5,
   "rejection_reasons": {
     "low liquidity": 32,
-    "too new": 25,
-    "low volume": 5,
-    "thin liquidity vs market cap": 17,
-    "few trades": 2
+    "too new": 28,
+    "thin liquidity vs market cap": 11,
+    "low volume": 6,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,80 +42,78 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003257",
-      "liquidity_usd": 206841.8,
-      "volume_24h": 129820.18,
-      "change_24h": -4.86,
-      "trades_24h": 1001,
-      "age_hours": 1533,
+      "price_usd": "0.003202",
+      "liquidity_usd": 205270.37,
+      "volume_24h": 77842.83,
+      "change_24h": 3.94,
+      "trades_24h": 810,
+      "age_hours": 1547,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3069991,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "LC SHIB",
-      "symbol": "LC",
-      "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-      "price_usd": "0.001171",
-      "liquidity_usd": 135756.26,
-      "volume_24h": 194020.05,
-      "change_24h": 71.16,
-      "trades_24h": 8037,
-      "age_hours": 16360,
-      "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-      "market_cap": 1171240,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "chomik",
-      "symbol": "chomik",
-      "address": "EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM",
-      "price_usd": "0.0002207",
-      "liquidity_usd": 40840.37,
-      "volume_24h": 140742.11,
-      "change_24h": 1823,
-      "trades_24h": 2833,
-      "age_hours": 13458,
-      "url": "https://dexscreener.com/solana/eymcwokyn9g8quqtcckpprsxaezxkchws2obafufului",
-      "market_cap": 219984,
+      "market_cap": 3017667,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Justice for Liang Jie Cai",
-      "symbol": "LIANG",
-      "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-      "price_usd": "0.0001848",
-      "liquidity_usd": 33047.34,
-      "volume_24h": 743937.07,
-      "change_24h": -56.76,
-      "trades_24h": 15591,
-      "age_hours": 158,
-      "url": "https://dexscreener.com/solana/j7slumcedcfbzixsjs2lzxnmhsw7na4ywkevlqyvhqvi",
-      "market_cap": 184802,
+      "name": "ZOGE",
+      "symbol": "ZOGE",
+      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "price_usd": "0.001024",
+      "liquidity_usd": 67379.41,
+      "volume_24h": 98069.86,
+      "change_24h": 45.26,
+      "trades_24h": 708,
+      "age_hours": 55,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+      "market_cap": 1024649,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
-      "symbol": "Suzy",
-      "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-      "price_usd": "0.0001603",
-      "liquidity_usd": 30251.27,
-      "volume_24h": 101891.6,
-      "change_24h": -31.16,
-      "trades_24h": 2541,
-      "age_hours": 123,
-      "url": "https://dexscreener.com/solana/8j8pni7n269rfdxzywzkdqgdt24tfrz38lbu38oktwwq",
-      "market_cap": 160335,
+      "name": "So Did Jesus",
+      "symbol": "Jesus",
+      "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "price_usd": "0.0001514",
+      "liquidity_usd": 33667.02,
+      "volume_24h": 195284.15,
+      "change_24h": 27.28,
+      "trades_24h": 4556,
+      "age_hours": 144,
+      "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
+      "market_cap": 151313,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "BEAN CAT",
+      "symbol": "BEANCAT",
+      "address": "3gVoT2jMFisyEWMrrpZQRA4m7gsRPZgFpU7gdqrkpump",
+      "price_usd": "0.0002337",
+      "liquidity_usd": 31092.73,
+      "volume_24h": 27337.56,
+      "change_24h": -3.53,
+      "trades_24h": 698,
+      "age_hours": 300,
+      "url": "https://dexscreener.com/solana/7vsftkemn5ycbmokwe5soat11aaqqjnn9e5sjfryfaqj",
+      "market_cap": 233769,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "The Wizarding World ",
+      "symbol": "WW",
+      "address": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
+      "price_usd": "0.0001874",
+      "liquidity_usd": 30805.61,
+      "volume_24h": 23462.98,
+      "change_24h": -18.22,
+      "trades_24h": 486,
+      "age_hours": 518,
+      "url": "https://dexscreener.com/solana/pjxgzmudyerjcvi1etnfkcyhhmnnpgwutlqtf63p6oa",
+      "market_cap": 175782,
       "strategies": [
         "baseline"
       ]

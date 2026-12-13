@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12 20:09 UTC",
-  "scanned": 38,
-  "passed": 5,
+  "updated": "2026-12-13 08:35 UTC",
+  "scanned": 42,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 32,
-    "too new": 25,
-    "thin liquidity vs market cap": 10,
-    "low volume": 5,
+    "low liquidity": 39,
+    "too new": 33,
+    "thin liquidity vs market cap": 14,
+    "low volume": 3,
     "few trades": 1
   },
   "rules": [
@@ -42,63 +42,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002591",
-      "liquidity_usd": 184829.14,
-      "volume_24h": 116697.35,
-      "change_24h": 7.64,
-      "trades_24h": 1291,
-      "age_hours": 1610,
+      "price_usd": "0.002515",
+      "liquidity_usd": 182088.45,
+      "volume_24h": 61625.71,
+      "change_24h": 9.37,
+      "trades_24h": 897,
+      "age_hours": 1622,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2442598,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "Rizzmas",
-      "symbol": "Rizzmas",
-      "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "price_usd": "0.0000006936",
-      "liquidity_usd": 145904.63,
-      "volume_24h": 19373.94,
-      "change_24h": 8.6,
-      "trades_24h": 530,
-      "age_hours": 26018,
-      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-      "market_cap": 344566,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "AU79",
-      "symbol": "AU79",
-      "address": "AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o",
-      "price_usd": "0.0008781",
-      "liquidity_usd": 133407.72,
-      "volume_24h": 158094.84,
-      "change_24h": -45.18,
-      "trades_24h": 2047,
-      "age_hours": 12216,
-      "url": "https://dexscreener.com/solana/cqmwcyb7fgor8z7as56yxbqzwjy7mnactmj6wulhgv5h",
-      "market_cap": 878172,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "hacked",
-      "symbol": "hacked",
-      "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-      "price_usd": "0.0003875",
-      "liquidity_usd": 44470.21,
-      "volume_24h": 363566.09,
-      "change_24h": 491,
-      "trades_24h": 7110,
-      "age_hours": 414,
-      "url": "https://dexscreener.com/solana/bznokmzvg8n6ra3ja22zbhytau6sjavc6tbvqkhq4gs8",
-      "market_cap": 383348,
+      "market_cap": 2370600,
       "strategies": [
         "baseline"
       ]
@@ -107,14 +58,30 @@
       "name": "Justice For Poppy",
       "symbol": "Poppy",
       "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
-      "price_usd": "0.0001805",
-      "liquidity_usd": 34568.94,
-      "volume_24h": 225567.15,
-      "change_24h": -54.43,
-      "trades_24h": 6046,
-      "age_hours": 125,
+      "price_usd": "0.0002239",
+      "liquidity_usd": 39068.47,
+      "volume_24h": 274196.07,
+      "change_24h": 26.1,
+      "trades_24h": 7190,
+      "age_hours": 137,
       "url": "https://dexscreener.com/solana/gr2fb1rpzx6xqwfex1tf3hnauckdhxvg21vqf2ynz5jl",
-      "market_cap": 180548,
+      "market_cap": 223998,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "hacked",
+      "symbol": "hacked",
+      "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+      "price_usd": "0.0002122",
+      "liquidity_usd": 33233.06,
+      "volume_24h": 456393.35,
+      "change_24h": -19.19,
+      "trades_24h": 9462,
+      "age_hours": 427,
+      "url": "https://dexscreener.com/solana/bznokmzvg8n6ra3ja22zbhytau6sjavc6tbvqkhq4gs8",
+      "market_cap": 209986,
       "strategies": [
         "baseline"
       ]

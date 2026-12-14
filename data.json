@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14 00:09 UTC",
-  "scanned": 47,
-  "passed": 7,
+  "updated": "2026-12-14 14:07 UTC",
+  "scanned": 36,
+  "passed": 2,
   "rejection_reasons": {
-    "too new": 35,
-    "low liquidity": 37,
-    "thin liquidity vs market cap": 14,
-    "low volume": 4,
-    "few trades": 2
+    "low liquidity": 33,
+    "low volume": 7,
+    "few trades": 5,
+    "thin liquidity vs market cap": 21,
+    "too new": 26
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,81 +39,17 @@
   },
   "candidates": [
     {
-      "name": "Rizzmas",
-      "symbol": "Rizzmas",
-      "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "price_usd": "0.000001339",
-      "liquidity_usd": 203249.08,
-      "volume_24h": 217508.23,
-      "change_24h": 97.18,
-      "trades_24h": 4815,
-      "age_hours": 26046,
-      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-      "market_cap": 665146,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002385",
-      "liquidity_usd": 177314.76,
-      "volume_24h": 39256.84,
-      "change_24h": -0.21,
-      "trades_24h": 650,
-      "age_hours": 1638,
+      "price_usd": "0.002502",
+      "liquidity_usd": 181729.45,
+      "volume_24h": 46754.98,
+      "change_24h": -1.74,
+      "trades_24h": 774,
+      "age_hours": 1652,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2248207,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "snowball",
-      "symbol": "snowball",
-      "address": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
-      "price_usd": "0.0006479",
-      "liquidity_usd": 127434.49,
-      "volume_24h": 660863,
-      "change_24h": 1357,
-      "trades_24h": 13484,
-      "age_hours": 8646,
-      "url": "https://dexscreener.com/solana/4kfhwqcsjwsrtq19flzfym3cgn4oasaj7zciuofx16ks",
-      "market_cap": 609055,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Hogecoin",
-      "symbol": "HOGE",
-      "address": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
-      "price_usd": "0.0003424",
-      "liquidity_usd": 77535.46,
-      "volume_24h": 133635.59,
-      "change_24h": 31.01,
-      "trades_24h": 1909,
-      "age_hours": 689,
-      "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
-      "market_cap": 327128,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Brok",
-      "symbol": "BROK",
-      "address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-      "price_usd": "0.0005896",
-      "liquidity_usd": 75121.11,
-      "volume_24h": 2230361.69,
-      "change_24h": 6203,
-      "trades_24h": 29949,
-      "age_hours": 40,
-      "url": "https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4",
-      "market_cap": 589670,
+      "market_cap": 2358339,
       "strategies": [
         "baseline"
       ]
@@ -122,33 +58,17 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001256",
-      "liquidity_usd": 71590.33,
-      "volume_24h": 87445.38,
-      "change_24h": 57.52,
-      "trades_24h": 826,
-      "age_hours": 146,
+      "price_usd": "0.001426",
+      "liquidity_usd": 75385.94,
+      "volume_24h": 141240.44,
+      "change_24h": 67,
+      "trades_24h": 17434,
+      "age_hours": 160,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1256575,
+      "market_cap": 1426125,
       "strategies": [
         "baseline",
         "medium_risk"
-      ]
-    },
-    {
-      "name": "Remember Punch",
-      "symbol": "PUNCH",
-      "address": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
-      "price_usd": "0.0002002",
-      "liquidity_usd": 33998.49,
-      "volume_24h": 487261.76,
-      "change_24h": 211,
-      "trades_24h": 7765,
-      "age_hours": 63,
-      "url": "https://dexscreener.com/solana/digumc14glt7egv9tg37qrb4aggpoytummqd1znk3pem",
-      "market_cap": 200204,
-      "strategies": [
-        "baseline"
       ]
     }
   ]

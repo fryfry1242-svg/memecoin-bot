@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14 14:07 UTC",
+  "updated": "2026-12-15 11:27 UTC",
   "scanned": 36,
-  "passed": 2,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 33,
-    "low volume": 7,
-    "few trades": 5,
-    "thin liquidity vs market cap": 21,
-    "too new": 26
+    "low liquidity": 30,
+    "too new": 29,
+    "thin liquidity vs market cap": 10,
+    "low volume": 3,
+    "few trades": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,14 +42,31 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002502",
-      "liquidity_usd": 181729.45,
-      "volume_24h": 46754.98,
-      "change_24h": -1.74,
-      "trades_24h": 774,
-      "age_hours": 1652,
+      "price_usd": "0.002019",
+      "liquidity_usd": 163168.74,
+      "volume_24h": 92709.55,
+      "change_24h": -22.83,
+      "trades_24h": 1050,
+      "age_hours": 1673,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2358339,
+      "market_cap": 1903113,
+      "strategies": [
+        "baseline",
+        "medium_risk"
+      ]
+    },
+    {
+      "name": "DoShiPepe",
+      "symbol": "DSP",
+      "address": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
+      "price_usd": "0.001639",
+      "liquidity_usd": 70749.29,
+      "volume_24h": 14939.69,
+      "change_24h": 5.59,
+      "trades_24h": 177,
+      "age_hours": 690,
+      "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
+      "market_cap": 655969,
       "strategies": [
         "baseline"
       ]
@@ -58,14 +75,14 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001426",
-      "liquidity_usd": 75385.94,
-      "volume_24h": 141240.44,
-      "change_24h": 67,
-      "trades_24h": 17434,
-      "age_hours": 160,
+      "price_usd": "0.001295",
+      "liquidity_usd": 67955.02,
+      "volume_24h": 91624.29,
+      "change_24h": -4.46,
+      "trades_24h": 22069,
+      "age_hours": 181,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1426125,
+      "market_cap": 1295030,
       "strategies": [
         "baseline",
         "medium_risk"

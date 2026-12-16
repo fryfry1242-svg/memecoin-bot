@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16 05:11 UTC",
-  "scanned": 45,
-  "passed": 5,
+  "updated": "2026-12-16 16:00 UTC",
+  "scanned": 36,
+  "passed": 7,
   "rejection_reasons": {
-    "low liquidity": 36,
-    "too new": 35,
-    "thin liquidity vs market cap": 14,
-    "low volume": 5,
-    "few trades": 2
+    "low liquidity": 28,
+    "low volume": 9,
+    "too new": 25,
+    "thin liquidity vs market cap": 10,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,31 +42,78 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002008",
-      "liquidity_usd": 162788.72,
-      "volume_24h": 90952.84,
-      "change_24h": -9.66,
-      "trades_24h": 1066,
-      "age_hours": 1691,
+      "price_usd": "0.002287",
+      "liquidity_usd": 173990.68,
+      "volume_24h": 80821.55,
+      "change_24h": 6.69,
+      "trades_24h": 1047,
+      "age_hours": 1702,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 1892357,
+      "market_cap": 2155533,
       "strategies": [
-        "baseline",
-        "medium_risk"
+        "baseline"
       ]
     },
     {
-      "name": "LC SHIB",
-      "symbol": "LC",
-      "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-      "price_usd": "0.0005462",
-      "liquidity_usd": 88322.66,
-      "volume_24h": 73238.13,
-      "change_24h": 15.59,
-      "trades_24h": 4217,
-      "age_hours": 16518,
-      "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-      "market_cap": 546212,
+      "name": "Brok",
+      "symbol": "BROK",
+      "address": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+      "price_usd": "0.001410",
+      "liquidity_usd": 164593.55,
+      "volume_24h": 1074458.94,
+      "change_24h": 11388,
+      "trades_24h": 11785,
+      "age_hours": 68,
+      "url": "https://dexscreener.com/solana/gzd1bgpx6h94aevu1o9tnizikxbxntjeax3vayxckqep",
+      "market_cap": 1408093,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Rizzmas",
+      "symbol": "Rizzmas",
+      "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+      "price_usd": "0.0000007003",
+      "liquidity_usd": 142933.48,
+      "volume_24h": 68209.71,
+      "change_24h": -18.27,
+      "trades_24h": 1628,
+      "age_hours": 26110,
+      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+      "market_cap": 347846,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "DEGO",
+      "symbol": "DEGO",
+      "address": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
+      "price_usd": "0.002759",
+      "liquidity_usd": 101664.4,
+      "volume_24h": 131540.19,
+      "change_24h": 551,
+      "trades_24h": 1127,
+      "age_hours": 1678,
+      "url": "https://dexscreener.com/solana/82g6mib9zrkujtt1itenfjru5h6pbrrpr452bqxmaqdw",
+      "market_cap": 2759341,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "DoShiPepe",
+      "symbol": "DSP",
+      "address": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
+      "price_usd": "0.002027",
+      "liquidity_usd": 77336.67,
+      "volume_24h": 20598.46,
+      "change_24h": 24.26,
+      "trades_24h": 241,
+      "age_hours": 719,
+      "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
+      "market_cap": 811077,
       "strategies": [
         "baseline"
       ]
@@ -75,47 +122,31 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001302",
-      "liquidity_usd": 68540.25,
-      "volume_24h": 76959.85,
-      "change_24h": 1.19,
-      "trades_24h": 31807,
-      "age_hours": 199,
+      "price_usd": "0.001196",
+      "liquidity_usd": 64085.87,
+      "volume_24h": 61232.08,
+      "change_24h": -18.77,
+      "trades_24h": 31902,
+      "age_hours": 209,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1302679,
+      "market_cap": 1196276,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
-      "name": "So Did Jesus",
-      "symbol": "Jesus",
-      "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0002623",
-      "liquidity_usd": 44152.75,
-      "volume_24h": 219101.51,
-      "change_24h": 171,
-      "trades_24h": 4857,
-      "age_hours": 288,
-      "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 262068,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Milo in Uncle Mode",
-      "symbol": "UNCLEMILO",
-      "address": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
-      "price_usd": "0.0003665",
-      "liquidity_usd": 40513.03,
-      "volume_24h": 188598.44,
-      "change_24h": 784,
-      "trades_24h": 4104,
-      "age_hours": 86,
-      "url": "https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w",
-      "market_cap": 366383,
+      "name": "coworker",
+      "symbol": "COWORKER",
+      "address": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
+      "price_usd": "0.00007804",
+      "liquidity_usd": 28634.01,
+      "volume_24h": 27308.98,
+      "change_24h": 52.23,
+      "trades_24h": 431,
+      "age_hours": 89,
+      "url": "https://dexscreener.com/solana/gbekpehcmdkkvrzhjcjhzmg74gzhu1xtcpa3rfjd2a8d",
+      "market_cap": 78046,
       "strategies": [
         "baseline"
       ]

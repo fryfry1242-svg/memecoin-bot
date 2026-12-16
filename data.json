@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16 16:00 UTC",
-  "scanned": 36,
-  "passed": 7,
+  "updated": "2026-12-16 23:03 UTC",
+  "scanned": 45,
+  "passed": 5,
   "rejection_reasons": {
-    "low liquidity": 28,
-    "low volume": 9,
-    "too new": 25,
-    "thin liquidity vs market cap": 10,
-    "few trades": 1
+    "low liquidity": 38,
+    "too new": 31,
+    "thin liquidity vs market cap": 15,
+    "low volume": 5,
+    "few trades": 3
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,30 +42,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002287",
-      "liquidity_usd": 173990.68,
-      "volume_24h": 80821.55,
-      "change_24h": 6.69,
-      "trades_24h": 1047,
-      "age_hours": 1702,
+      "price_usd": "0.002083",
+      "liquidity_usd": 165977.55,
+      "volume_24h": 65740.03,
+      "change_24h": -0.11,
+      "trades_24h": 982,
+      "age_hours": 1709,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2155533,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Brok",
-      "symbol": "BROK",
-      "address": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
-      "price_usd": "0.001410",
-      "liquidity_usd": 164593.55,
-      "volume_24h": 1074458.94,
-      "change_24h": 11388,
-      "trades_24h": 11785,
-      "age_hours": 68,
-      "url": "https://dexscreener.com/solana/gzd1bgpx6h94aevu1o9tnizikxbxntjeax3vayxckqep",
-      "market_cap": 1408093,
+      "market_cap": 1963743,
       "strategies": [
         "baseline"
       ]
@@ -74,14 +58,14 @@
       "name": "Rizzmas",
       "symbol": "Rizzmas",
       "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "price_usd": "0.0000007003",
-      "liquidity_usd": 142933.48,
-      "volume_24h": 68209.71,
-      "change_24h": -18.27,
-      "trades_24h": 1628,
-      "age_hours": 26110,
+      "price_usd": "0.0000006833",
+      "liquidity_usd": 142220.18,
+      "volume_24h": 71426.82,
+      "change_24h": -16.72,
+      "trades_24h": 1731,
+      "age_hours": 26117,
       "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-      "market_cap": 347846,
+      "market_cap": 339418,
       "strategies": [
         "baseline"
       ]
@@ -90,14 +74,14 @@
       "name": "DEGO",
       "symbol": "DEGO",
       "address": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
-      "price_usd": "0.002759",
-      "liquidity_usd": 101664.4,
-      "volume_24h": 131540.19,
-      "change_24h": 551,
-      "trades_24h": 1127,
-      "age_hours": 1678,
+      "price_usd": "0.002415",
+      "liquidity_usd": 96027.9,
+      "volume_24h": 142991.56,
+      "change_24h": 455,
+      "trades_24h": 1686,
+      "age_hours": 1685,
       "url": "https://dexscreener.com/solana/82g6mib9zrkujtt1itenfjru5h6pbrrpr452bqxmaqdw",
-      "market_cap": 2759341,
+      "market_cap": 2415743,
       "strategies": [
         "baseline"
       ]
@@ -106,14 +90,14 @@
       "name": "DoShiPepe",
       "symbol": "DSP",
       "address": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
-      "price_usd": "0.002027",
-      "liquidity_usd": 77336.67,
-      "volume_24h": 20598.46,
-      "change_24h": 24.26,
-      "trades_24h": 241,
-      "age_hours": 719,
+      "price_usd": "0.002162",
+      "liquidity_usd": 80511.56,
+      "volume_24h": 20209.92,
+      "change_24h": 18.13,
+      "trades_24h": 233,
+      "age_hours": 726,
       "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-      "market_cap": 811077,
+      "market_cap": 865082,
       "strategies": [
         "baseline"
       ]
@@ -122,33 +106,17 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001196",
-      "liquidity_usd": 64085.87,
-      "volume_24h": 61232.08,
-      "change_24h": -18.77,
-      "trades_24h": 31902,
-      "age_hours": 209,
+      "price_usd": "0.001302",
+      "liquidity_usd": 69154.11,
+      "volume_24h": 37455.46,
+      "change_24h": -1.16,
+      "trades_24h": 32319,
+      "age_hours": 217,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1196276,
+      "market_cap": 1302362,
       "strategies": [
         "baseline",
         "medium_risk"
-      ]
-    },
-    {
-      "name": "coworker",
-      "symbol": "COWORKER",
-      "address": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
-      "price_usd": "0.00007804",
-      "liquidity_usd": 28634.01,
-      "volume_24h": 27308.98,
-      "change_24h": 52.23,
-      "trades_24h": 431,
-      "age_hours": 89,
-      "url": "https://dexscreener.com/solana/gbekpehcmdkkvrzhjcjhzmg74gzhu1xtcpa3rfjd2a8d",
-      "market_cap": 78046,
-      "strategies": [
-        "baseline"
       ]
     }
   ]

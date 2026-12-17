@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16 23:03 UTC",
-  "scanned": 45,
-  "passed": 5,
+  "updated": "2026-12-17 03:15 UTC",
+  "scanned": 43,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 38,
-    "too new": 31,
-    "thin liquidity vs market cap": 15,
-    "low volume": 5,
-    "few trades": 3
+    "low liquidity": 37,
+    "too new": 34,
+    "thin liquidity vs market cap": 11,
+    "low volume": 6,
+    "few trades": 4
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,62 +42,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002083",
-      "liquidity_usd": 165977.55,
-      "volume_24h": 65740.03,
-      "change_24h": -0.11,
-      "trades_24h": 982,
-      "age_hours": 1709,
+      "price_usd": "0.002453",
+      "liquidity_usd": 180346.29,
+      "volume_24h": 68437.58,
+      "change_24h": 19.53,
+      "trades_24h": 1022,
+      "age_hours": 1713,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 1963743,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Rizzmas",
-      "symbol": "Rizzmas",
-      "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "price_usd": "0.0000006833",
-      "liquidity_usd": 142220.18,
-      "volume_24h": 71426.82,
-      "change_24h": -16.72,
-      "trades_24h": 1731,
-      "age_hours": 26117,
-      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-      "market_cap": 339418,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "DEGO",
-      "symbol": "DEGO",
-      "address": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
-      "price_usd": "0.002415",
-      "liquidity_usd": 96027.9,
-      "volume_24h": 142991.56,
-      "change_24h": 455,
-      "trades_24h": 1686,
-      "age_hours": 1685,
-      "url": "https://dexscreener.com/solana/82g6mib9zrkujtt1itenfjru5h6pbrrpr452bqxmaqdw",
-      "market_cap": 2415743,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "DoShiPepe",
-      "symbol": "DSP",
-      "address": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
-      "price_usd": "0.002162",
-      "liquidity_usd": 80511.56,
-      "volume_24h": 20209.92,
-      "change_24h": 18.13,
-      "trades_24h": 233,
-      "age_hours": 726,
-      "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-      "market_cap": 865082,
+      "market_cap": 2312166,
       "strategies": [
         "baseline"
       ]
@@ -106,17 +58,33 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001302",
-      "liquidity_usd": 69154.11,
-      "volume_24h": 37455.46,
-      "change_24h": -1.16,
-      "trades_24h": 32319,
-      "age_hours": 217,
+      "price_usd": "0.001324",
+      "liquidity_usd": 70683.76,
+      "volume_24h": 39677.16,
+      "change_24h": 0.63,
+      "trades_24h": 32256,
+      "age_hours": 221,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1302362,
+      "market_cap": 1324847,
       "strategies": [
         "baseline",
         "medium_risk"
+      ]
+    },
+    {
+      "name": "This is fine",
+      "symbol": "FINE",
+      "address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+      "price_usd": "0.0006543",
+      "liquidity_usd": 50626.44,
+      "volume_24h": 17093.58,
+      "change_24h": 11.7,
+      "trades_24h": 307,
+      "age_hours": 316,
+      "url": "https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw",
+      "market_cap": 636022,
+      "strategies": [
+        "baseline"
       ]
     }
   ]

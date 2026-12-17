@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-17 10:20 UTC",
-  "scanned": 44,
+  "updated": "2026-12-17 16:48 UTC",
+  "scanned": 38,
   "passed": 4,
   "rejection_reasons": {
-    "low liquidity": 37,
-    "too new": 32,
-    "thin liquidity vs market cap": 12,
-    "low volume": 10,
-    "few trades": 4
+    "low liquidity": 32,
+    "too new": 26,
+    "thin liquidity vs market cap": 8,
+    "low volume": 7,
+    "few trades": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,14 +42,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002464",
-      "liquidity_usd": 180790.66,
-      "volume_24h": 49300.26,
-      "change_24h": 12.15,
-      "trades_24h": 894,
-      "age_hours": 1720,
+      "price_usd": "0.002625",
+      "liquidity_usd": 186683.35,
+      "volume_24h": 41839.85,
+      "change_24h": 20.3,
+      "trades_24h": 800,
+      "age_hours": 1726,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2323021,
+      "market_cap": 2474144,
       "strategies": [
         "baseline"
       ]
@@ -58,14 +58,14 @@
       "name": "DoShiPepe",
       "symbol": "DSP",
       "address": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
-      "price_usd": "0.002090",
-      "liquidity_usd": 80624.04,
-      "volume_24h": 16464.26,
-      "change_24h": 7.98,
-      "trades_24h": 220,
-      "age_hours": 737,
+      "price_usd": "0.001989",
+      "liquidity_usd": 79280.14,
+      "volume_24h": 13334.46,
+      "change_24h": -4.16,
+      "trades_24h": 197,
+      "age_hours": 744,
       "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-      "market_cap": 836036,
+      "market_cap": 795791,
       "strategies": [
         "baseline"
       ]
@@ -74,30 +74,30 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001254",
-      "liquidity_usd": 69024.09,
-      "volume_24h": 32693.35,
-      "change_24h": -1.06,
-      "trades_24h": 32230,
-      "age_hours": 228,
+      "price_usd": "0.001207",
+      "liquidity_usd": 67550.25,
+      "volume_24h": 31180.13,
+      "change_24h": -4.69,
+      "trades_24h": 31906,
+      "age_hours": 234,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1254700,
+      "market_cap": 1207356,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "This is fine",
-      "symbol": "FINE",
-      "address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
-      "price_usd": "0.0006272",
-      "liquidity_usd": 49926.7,
-      "volume_24h": 17587.78,
-      "change_24h": -3.16,
-      "trades_24h": 326,
-      "age_hours": 324,
-      "url": "https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw",
-      "market_cap": 609740,
+      "name": "So Did Jesus",
+      "symbol": "Jesus",
+      "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "price_usd": "0.0002007",
+      "liquidity_usd": 39496,
+      "volume_24h": 148690.11,
+      "change_24h": -20.21,
+      "trades_24h": 3561,
+      "age_hours": 323,
+      "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
+      "market_cap": 200570,
       "strategies": [
         "baseline"
       ]

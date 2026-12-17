@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17 03:15 UTC",
-  "scanned": 43,
-  "passed": 3,
+  "updated": "2026-12-17 10:20 UTC",
+  "scanned": 44,
+  "passed": 4,
   "rejection_reasons": {
     "low liquidity": 37,
-    "too new": 34,
-    "thin liquidity vs market cap": 11,
-    "low volume": 6,
+    "too new": 32,
+    "thin liquidity vs market cap": 12,
+    "low volume": 10,
     "few trades": 4
   },
   "rules": [
@@ -42,14 +42,30 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002453",
-      "liquidity_usd": 180346.29,
-      "volume_24h": 68437.58,
-      "change_24h": 19.53,
-      "trades_24h": 1022,
-      "age_hours": 1713,
+      "price_usd": "0.002464",
+      "liquidity_usd": 180790.66,
+      "volume_24h": 49300.26,
+      "change_24h": 12.15,
+      "trades_24h": 894,
+      "age_hours": 1720,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2312166,
+      "market_cap": 2323021,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "DoShiPepe",
+      "symbol": "DSP",
+      "address": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
+      "price_usd": "0.002090",
+      "liquidity_usd": 80624.04,
+      "volume_24h": 16464.26,
+      "change_24h": 7.98,
+      "trades_24h": 220,
+      "age_hours": 737,
+      "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
+      "market_cap": 836036,
       "strategies": [
         "baseline"
       ]
@@ -58,31 +74,30 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001324",
-      "liquidity_usd": 70683.76,
-      "volume_24h": 39677.16,
-      "change_24h": 0.63,
-      "trades_24h": 32256,
-      "age_hours": 221,
+      "price_usd": "0.001254",
+      "liquidity_usd": 69024.09,
+      "volume_24h": 32693.35,
+      "change_24h": -1.06,
+      "trades_24h": 32230,
+      "age_hours": 228,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1324847,
+      "market_cap": 1254700,
       "strategies": [
-        "baseline",
-        "medium_risk"
+        "baseline"
       ]
     },
     {
       "name": "This is fine",
       "symbol": "FINE",
       "address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
-      "price_usd": "0.0006543",
-      "liquidity_usd": 50626.44,
-      "volume_24h": 17093.58,
-      "change_24h": 11.7,
-      "trades_24h": 307,
-      "age_hours": 316,
+      "price_usd": "0.0006272",
+      "liquidity_usd": 49926.7,
+      "volume_24h": 17587.78,
+      "change_24h": -3.16,
+      "trades_24h": 326,
+      "age_hours": 324,
       "url": "https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw",
-      "market_cap": 636022,
+      "market_cap": 609740,
       "strategies": [
         "baseline"
       ]

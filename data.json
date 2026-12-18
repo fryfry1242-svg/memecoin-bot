@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18 05:45 UTC",
-  "scanned": 39,
+  "updated": "2026-12-18 12:08 UTC",
+  "scanned": 37,
   "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 34,
-    "too new": 28,
-    "low volume": 5,
-    "few trades": 3,
-    "thin liquidity vs market cap": 15,
-    "unknown age": 1
+    "low liquidity": 33,
+    "too new": 26,
+    "thin liquidity vs market cap": 16,
+    "low volume": 11,
+    "few trades": 7,
+    "buys but no sells": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -40,52 +40,52 @@
   },
   "candidates": [
     {
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.002294",
+      "liquidity_usd": 174416.34,
+      "volume_24h": 37000.73,
+      "change_24h": -3.23,
+      "trades_24h": 717,
+      "age_hours": 1746,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 2162409,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "DoShiPepe",
+      "symbol": "DSP",
+      "address": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
+      "price_usd": "0.001770",
+      "liquidity_usd": 73345.05,
+      "volume_24h": 30218.16,
+      "change_24h": -15.97,
+      "trades_24h": 346,
+      "age_hours": 763,
+      "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
+      "market_cap": 708380,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001342",
-      "liquidity_usd": 70676.47,
-      "volume_24h": 43853.82,
-      "change_24h": 2.18,
-      "trades_24h": 31267,
-      "age_hours": 247,
+      "price_usd": "0.001298",
+      "liquidity_usd": 69353.1,
+      "volume_24h": 48260.32,
+      "change_24h": 1.84,
+      "trades_24h": 31329,
+      "age_hours": 254,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1342405,
+      "market_cap": 1298818,
       "strategies": [
         "baseline",
         "medium_risk"
-      ]
-    },
-    {
-      "name": "Odall markets",
-      "symbol": "ODALL",
-      "address": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-      "price_usd": "0.0005472",
-      "liquidity_usd": 48937.81,
-      "volume_24h": 226000.51,
-      "change_24h": 8.68,
-      "trades_24h": 7039,
-      "age_hours": 57,
-      "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-      "market_cap": 547254,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "So Did Jesus",
-      "symbol": "Jesus",
-      "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0002603",
-      "liquidity_usd": 44671.46,
-      "volume_24h": 172742.06,
-      "change_24h": 63.41,
-      "trades_24h": 3410,
-      "age_hours": 336,
-      "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 260132,
-      "strategies": [
-        "baseline"
       ]
     }
   ]

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19 05:57 UTC",
-  "scanned": 46,
-  "passed": 5,
+  "updated": "2026-12-19 11:47 UTC",
+  "scanned": 39,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 38,
-    "too new": 29,
-    "thin liquidity vs market cap": 10,
-    "low volume": 12,
-    "few trades": 4
+    "low liquidity": 33,
+    "too new": 30,
+    "thin liquidity vs market cap": 7,
+    "low volume": 4,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -43,29 +43,13 @@
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "price_usd": "0.003012",
-      "liquidity_usd": 200282.56,
-      "volume_24h": 39650.95,
-      "change_24h": 28.9,
-      "trades_24h": 760,
-      "age_hours": 1763,
+      "liquidity_usd": 200305.72,
+      "volume_24h": 48538.69,
+      "change_24h": 30.11,
+      "trades_24h": 1009,
+      "age_hours": 1769,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2838904,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "three.ws",
-      "symbol": "three",
-      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0005977",
-      "liquidity_usd": 131523.06,
-      "volume_24h": 102190.71,
-      "change_24h": 74.87,
-      "trades_24h": 17627,
-      "age_hours": 5615,
-      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 597572,
+      "market_cap": 2838683,
       "strategies": [
         "baseline"
       ]
@@ -74,47 +58,31 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001166",
-      "liquidity_usd": 68057.73,
-      "volume_24h": 52932.49,
-      "change_24h": -11.6,
-      "trades_24h": 26303,
-      "age_hours": 271,
+      "price_usd": "0.001050",
+      "liquidity_usd": 63925.53,
+      "volume_24h": 53656.34,
+      "change_24h": -19.05,
+      "trades_24h": 26297,
+      "age_hours": 277,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1166860,
+      "market_cap": 1050758,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
-      "name": "This is fine",
-      "symbol": "FINE",
-      "address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
-      "price_usd": "0.0007854",
-      "liquidity_usd": 57906.64,
-      "volume_24h": 19995.89,
-      "change_24h": 32.01,
-      "trades_24h": 297,
-      "age_hours": 367,
-      "url": "https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw",
-      "market_cap": 763451,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "Achi",
       "symbol": "Achi",
       "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "price_usd": "0.0001989",
-      "liquidity_usd": 36722.76,
-      "volume_24h": 237373.3,
-      "change_24h": 133,
-      "trades_24h": 6457,
-      "age_hours": 74,
+      "price_usd": "0.0002424",
+      "liquidity_usd": 40740.32,
+      "volume_24h": 198234.68,
+      "change_24h": 113,
+      "trades_24h": 5127,
+      "age_hours": 80,
       "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
-      "market_cap": 198639,
+      "market_cap": 242072,
       "strategies": [
         "baseline"
       ]

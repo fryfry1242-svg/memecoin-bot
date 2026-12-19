@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19 00:49 UTC",
-  "scanned": 45,
-  "passed": 4,
+  "updated": "2026-12-19 05:57 UTC",
+  "scanned": 46,
+  "passed": 5,
   "rejection_reasons": {
-    "low liquidity": 37,
-    "too new": 33,
-    "thin liquidity vs market cap": 15,
-    "low volume": 6,
-    "few trades": 1
+    "low liquidity": 38,
+    "too new": 29,
+    "thin liquidity vs market cap": 10,
+    "low volume": 12,
+    "few trades": 4
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,14 +42,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002774",
-      "liquidity_usd": 192096.37,
-      "volume_24h": 42337.96,
-      "change_24h": 7.07,
-      "trades_24h": 770,
-      "age_hours": 1758,
+      "price_usd": "0.003012",
+      "liquidity_usd": 200282.56,
+      "volume_24h": 39650.95,
+      "change_24h": 28.9,
+      "trades_24h": 760,
+      "age_hours": 1763,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2614631,
+      "market_cap": 2838904,
       "strategies": [
         "baseline"
       ]
@@ -58,46 +58,63 @@
       "name": "three.ws",
       "symbol": "three",
       "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0003435",
-      "liquidity_usd": 98652.64,
-      "volume_24h": 56993.56,
-      "change_24h": 0.55,
-      "trades_24h": 9654,
-      "age_hours": 5610,
+      "price_usd": "0.0005977",
+      "liquidity_usd": 131523.06,
+      "volume_24h": 102190.71,
+      "change_24h": 74.87,
+      "trades_24h": 17627,
+      "age_hours": 5615,
       "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 343421,
+      "market_cap": 597572,
       "strategies": [
         "baseline"
+      ]
+    },
+    {
+      "name": "ZOGE",
+      "symbol": "ZOGE",
+      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "price_usd": "0.001166",
+      "liquidity_usd": 68057.73,
+      "volume_24h": 52932.49,
+      "change_24h": -11.6,
+      "trades_24h": 26303,
+      "age_hours": 271,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+      "market_cap": 1166860,
+      "strategies": [
+        "baseline",
+        "medium_risk"
       ]
     },
     {
       "name": "This is fine",
       "symbol": "FINE",
       "address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
-      "price_usd": "0.0007314",
-      "liquidity_usd": 54931.13,
-      "volume_24h": 22504.74,
-      "change_24h": 29.09,
-      "trades_24h": 319,
-      "age_hours": 362,
+      "price_usd": "0.0007854",
+      "liquidity_usd": 57906.64,
+      "volume_24h": 19995.89,
+      "change_24h": 32.01,
+      "trades_24h": 297,
+      "age_hours": 367,
       "url": "https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw",
-      "market_cap": 711038,
+      "market_cap": 763451,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Jimmy Rustles",
-      "symbol": "JIMMY",
-      "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-      "price_usd": "0.0002730",
-      "liquidity_usd": 50614.16,
-      "volume_24h": 191130.47,
-      "change_24h": 86.51,
-      "trades_24h": 4728,
-      "age_hours": 604,
-      "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
-      "market_cap": 255023,
+      "name": "Achi",
+      "symbol": "Achi",
+      "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+      "price_usd": "0.0001989",
+      "liquidity_usd": 36722.76,
+      "volume_24h": 237373.3,
+      "change_24h": 133,
+      "trades_24h": 6457,
+      "age_hours": 74,
+      "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
+      "market_cap": 198639,
       "strategies": [
         "baseline"
       ]

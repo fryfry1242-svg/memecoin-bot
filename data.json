@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-19 16:38 UTC",
-  "scanned": 33,
-  "passed": 4,
+  "updated": "2026-12-19 19:58 UTC",
+  "scanned": 37,
+  "passed": 6,
   "rejection_reasons": {
-    "low liquidity": 28,
-    "low volume": 3,
-    "too new": 25,
-    "thin liquidity vs market cap": 11,
-    "few trades": 1
+    "low liquidity": 29,
+    "too new": 26,
+    "thin liquidity vs market cap": 10,
+    "low volume": 3
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,14 +41,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003415",
-      "liquidity_usd": 213497.69,
-      "volume_24h": 65224.31,
-      "change_24h": 41.72,
-      "trades_24h": 2106,
-      "age_hours": 1774,
+      "price_usd": "0.003229",
+      "liquidity_usd": 207580.26,
+      "volume_24h": 73251.59,
+      "change_24h": 18.77,
+      "trades_24h": 2135,
+      "age_hours": 1777,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3218540,
+      "market_cap": 3043524,
       "strategies": [
         "baseline"
       ]
@@ -58,14 +57,14 @@
       "name": "Rizzmas",
       "symbol": "Rizzmas",
       "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "price_usd": "0.0000007950",
-      "liquidity_usd": 161583.18,
-      "volume_24h": 35653.39,
-      "change_24h": -0.07,
-      "trades_24h": 1026,
-      "age_hours": 26183,
+      "price_usd": "0.0000007992",
+      "liquidity_usd": 161594.59,
+      "volume_24h": 33531.85,
+      "change_24h": 4.77,
+      "trades_24h": 969,
+      "age_hours": 26186,
       "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-      "market_cap": 394886,
+      "market_cap": 396977,
       "strategies": [
         "baseline"
       ]
@@ -74,14 +73,46 @@
       "name": "three.ws",
       "symbol": "three",
       "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0008534",
-      "liquidity_usd": 158662.83,
-      "volume_24h": 934415.16,
-      "change_24h": 146,
-      "trades_24h": 45858,
-      "age_hours": 5625,
+      "price_usd": "0.0008033",
+      "liquidity_usd": 153627.41,
+      "volume_24h": 1005538.14,
+      "change_24h": 133,
+      "trades_24h": 50857,
+      "age_hours": 5629,
       "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 853111,
+      "market_cap": 803053,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "WASTED",
+      "symbol": "WASTED",
+      "address": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
+      "price_usd": "0.0002921",
+      "liquidity_usd": 50652.94,
+      "volume_24h": 15732.71,
+      "change_24h": 1.17,
+      "trades_24h": 776,
+      "age_hours": 1202,
+      "url": "https://dexscreener.com/solana/tt7dks9yjjzj1fwmgopmkbmdrezzymamrhodcgdfwqn",
+      "market_cap": 286572,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Jimmy Rustles",
+      "symbol": "JIMMY",
+      "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "price_usd": "0.0002470",
+      "liquidity_usd": 48511.82,
+      "volume_24h": 214120.44,
+      "change_24h": 11.37,
+      "trades_24h": 5447,
+      "age_hours": 623,
+      "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
+      "market_cap": 230684,
       "strategies": [
         "baseline"
       ]
@@ -90,14 +121,14 @@
       "name": "Achi",
       "symbol": "Achi",
       "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "price_usd": "0.0001543",
-      "liquidity_usd": 32377.89,
-      "volume_24h": 210979.58,
-      "change_24h": 17.32,
-      "trades_24h": 5396,
-      "age_hours": 85,
+      "price_usd": "0.0001582",
+      "liquidity_usd": 32753.79,
+      "volume_24h": 200346.87,
+      "change_24h": 23.91,
+      "trades_24h": 5185,
+      "age_hours": 88,
       "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
-      "market_cap": 154108,
+      "market_cap": 158045,
       "strategies": [
         "baseline"
       ]

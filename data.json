@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19 11:47 UTC",
-  "scanned": 39,
-  "passed": 3,
+  "updated": "2026-12-19 16:38 UTC",
+  "scanned": 33,
+  "passed": 4,
   "rejection_reasons": {
-    "low liquidity": 33,
-    "too new": 30,
-    "thin liquidity vs market cap": 7,
-    "low volume": 4,
+    "low liquidity": 28,
+    "low volume": 3,
+    "too new": 25,
+    "thin liquidity vs market cap": 11,
     "few trades": 1
   },
   "rules": [
@@ -42,47 +42,62 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003012",
-      "liquidity_usd": 200305.72,
-      "volume_24h": 48538.69,
-      "change_24h": 30.11,
-      "trades_24h": 1009,
-      "age_hours": 1769,
+      "price_usd": "0.003415",
+      "liquidity_usd": 213497.69,
+      "volume_24h": 65224.31,
+      "change_24h": 41.72,
+      "trades_24h": 2106,
+      "age_hours": 1774,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2838683,
+      "market_cap": 3218540,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "ZOGE",
-      "symbol": "ZOGE",
-      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001050",
-      "liquidity_usd": 63925.53,
-      "volume_24h": 53656.34,
-      "change_24h": -19.05,
-      "trades_24h": 26297,
-      "age_hours": 277,
-      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1050758,
+      "name": "Rizzmas",
+      "symbol": "Rizzmas",
+      "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+      "price_usd": "0.0000007950",
+      "liquidity_usd": 161583.18,
+      "volume_24h": 35653.39,
+      "change_24h": -0.07,
+      "trades_24h": 1026,
+      "age_hours": 26183,
+      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+      "market_cap": 394886,
       "strategies": [
-        "baseline",
-        "medium_risk"
+        "baseline"
+      ]
+    },
+    {
+      "name": "three.ws",
+      "symbol": "three",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "price_usd": "0.0008534",
+      "liquidity_usd": 158662.83,
+      "volume_24h": 934415.16,
+      "change_24h": 146,
+      "trades_24h": 45858,
+      "age_hours": 5625,
+      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+      "market_cap": 853111,
+      "strategies": [
+        "baseline"
       ]
     },
     {
       "name": "Achi",
       "symbol": "Achi",
       "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "price_usd": "0.0002424",
-      "liquidity_usd": 40740.32,
-      "volume_24h": 198234.68,
-      "change_24h": 113,
-      "trades_24h": 5127,
-      "age_hours": 80,
+      "price_usd": "0.0001543",
+      "liquidity_usd": 32377.89,
+      "volume_24h": 210979.58,
+      "change_24h": 17.32,
+      "trades_24h": 5396,
+      "age_hours": 85,
       "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
-      "market_cap": 242072,
+      "market_cap": 154108,
       "strategies": [
         "baseline"
       ]

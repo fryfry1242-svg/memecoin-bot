@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19 22:55 UTC",
-  "scanned": 42,
-  "passed": 10,
+  "updated": "2026-12-20 01:43 UTC",
+  "scanned": 37,
+  "passed": 6,
   "rejection_reasons": {
-    "low liquidity": 30,
-    "too new": 25,
-    "thin liquidity vs market cap": 6,
-    "low volume": 3
+    "low liquidity": 28,
+    "too new": 27,
+    "thin liquidity vs market cap": 9,
+    "low volume": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -38,50 +38,17 @@
   },
   "candidates": [
     {
-      "name": "three.ws",
-      "symbol": "three",
-      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.001098",
-      "liquidity_usd": 180471.43,
-      "volume_24h": 1087392.24,
-      "change_24h": 222,
-      "trades_24h": 49460,
-      "age_hours": 5632,
-      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 1097850,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "Rizzmas",
-      "symbol": "Rizzmas",
-      "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "price_usd": "0.0000007890",
-      "liquidity_usd": 161016.39,
-      "volume_24h": 35129.34,
-      "change_24h": 2.9,
-      "trades_24h": 953,
-      "age_hours": 26189,
-      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-      "market_cap": 391932,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "Odall markets",
       "symbol": "ODALL",
       "address": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-      "price_usd": "0.0008733",
-      "liquidity_usd": 64689.81,
-      "volume_24h": 72309.11,
-      "change_24h": 13.08,
-      "trades_24h": 2728,
-      "age_hours": 98,
+      "price_usd": "0.0008949",
+      "liquidity_usd": 65426.18,
+      "volume_24h": 74325.18,
+      "change_24h": 12.8,
+      "trades_24h": 3524,
+      "age_hours": 101,
       "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-      "market_cap": 873356,
+      "market_cap": 894986,
       "strategies": [
         "baseline"
       ]
@@ -90,14 +57,14 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.0008473",
-      "liquidity_usd": 57910.95,
-      "volume_24h": 96885.55,
-      "change_24h": -29.06,
-      "trades_24h": 27605,
-      "age_hours": 288,
+      "price_usd": "0.0008083",
+      "liquidity_usd": 56092.45,
+      "volume_24h": 103752.36,
+      "change_24h": -29.79,
+      "trades_24h": 35158,
+      "age_hours": 291,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 847352,
+      "market_cap": 808313,
       "strategies": [
         "baseline"
       ]
@@ -106,14 +73,14 @@
       "name": "WASTED",
       "symbol": "WASTED",
       "address": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
-      "price_usd": "0.0003117",
-      "liquidity_usd": 52541.09,
-      "volume_24h": 15398.46,
-      "change_24h": -1.43,
-      "trades_24h": 651,
-      "age_hours": 1205,
+      "price_usd": "0.0003171",
+      "liquidity_usd": 52953.94,
+      "volume_24h": 14065.47,
+      "change_24h": -4.78,
+      "trades_24h": 621,
+      "age_hours": 1208,
       "url": "https://dexscreener.com/solana/tt7dks9yjjzj1fwmgopmkbmdrezzymamrhodcgdfwqn",
-      "market_cap": 305873,
+      "market_cap": 311177,
       "strategies": [
         "baseline"
       ]
@@ -122,14 +89,14 @@
       "name": "Jimmy Rustles",
       "symbol": "JIMMY",
       "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-      "price_usd": "0.0002551",
-      "liquidity_usd": 49491.18,
-      "volume_24h": 109644.76,
-      "change_24h": -15.34,
-      "trades_24h": 3652,
-      "age_hours": 626,
+      "price_usd": "0.0002398",
+      "liquidity_usd": 47941,
+      "volume_24h": 84256.45,
+      "change_24h": -14.35,
+      "trades_24h": 2929,
+      "age_hours": 629,
       "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
-      "market_cap": 238295,
+      "market_cap": 224007,
       "strategies": [
         "baseline"
       ]
@@ -138,30 +105,14 @@
       "name": "So Did Jesus",
       "symbol": "Jesus",
       "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0001705",
-      "liquidity_usd": 37578.04,
-      "volume_24h": 69583.91,
-      "change_24h": -13.83,
-      "trades_24h": 1780,
-      "age_hours": 377,
+      "price_usd": "0.0001490",
+      "liquidity_usd": 35088,
+      "volume_24h": 72043.72,
+      "change_24h": -24.91,
+      "trades_24h": 1896,
+      "age_hours": 380,
       "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 170395,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Achi",
-      "symbol": "Achi",
-      "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "price_usd": "0.0001537",
-      "liquidity_usd": 32400.23,
-      "volume_24h": 197318.78,
-      "change_24h": 8.64,
-      "trades_24h": 5175,
-      "age_hours": 91,
-      "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
-      "market_cap": 153500,
+      "market_cap": 148928,
       "strategies": [
         "baseline"
       ]
@@ -170,30 +121,14 @@
       "name": "Roaring Kitty",
       "symbol": "Donut",
       "address": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
-      "price_usd": "0.0001583",
-      "liquidity_usd": 27158.88,
-      "volume_24h": 266550.85,
-      "change_24h": 132,
-      "trades_24h": 7233,
-      "age_hours": 37,
+      "price_usd": "0.0001422",
+      "liquidity_usd": 25739.14,
+      "volume_24h": 247368.62,
+      "change_24h": 115,
+      "trades_24h": 6413,
+      "age_hours": 40,
       "url": "https://dexscreener.com/solana/6x8rjyhh3qnjjhgoscyvqyk6f7spwj7gv3rpiemglrvo",
-      "market_cap": 158302,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "effective optimism",
-      "symbol": "e/opt",
-      "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
-      "price_usd": "0.0001200",
-      "liquidity_usd": 25466.31,
-      "volume_24h": 1079479.66,
-      "change_24h": 17.66,
-      "trades_24h": 23110,
-      "age_hours": 48,
-      "url": "https://dexscreener.com/solana/epz1ptjzqcvd9d2regbem4tp8c9v7yk9ifbt1u2xawsp",
-      "market_cap": 119876,
+      "market_cap": 142287,
       "strategies": [
         "baseline"
       ]

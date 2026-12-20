@@ -1,12 +1,14 @@
 {
-  "updated": "2026-12-20 01:43 UTC",
-  "scanned": 37,
-  "passed": 6,
+  "updated": "2026-12-20 07:07 UTC",
+  "scanned": 43,
+  "passed": 4,
   "rejection_reasons": {
-    "low liquidity": 28,
-    "too new": 27,
-    "thin liquidity vs market cap": 9,
-    "low volume": 2
+    "low liquidity": 38,
+    "too new": 32,
+    "thin liquidity vs market cap": 14,
+    "low volume": 5,
+    "unknown age": 1,
+    "few trades": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -41,14 +43,14 @@
       "name": "Odall markets",
       "symbol": "ODALL",
       "address": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-      "price_usd": "0.0008949",
-      "liquidity_usd": 65426.18,
-      "volume_24h": 74325.18,
-      "change_24h": 12.8,
-      "trades_24h": 3524,
-      "age_hours": 101,
+      "price_usd": "0.0007640",
+      "liquidity_usd": 60195.44,
+      "volume_24h": 78996.74,
+      "change_24h": -7.18,
+      "trades_24h": 3680,
+      "age_hours": 106,
       "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-      "market_cap": 894986,
+      "market_cap": 764004,
       "strategies": [
         "baseline"
       ]
@@ -57,30 +59,14 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.0008083",
-      "liquidity_usd": 56092.45,
-      "volume_24h": 103752.36,
-      "change_24h": -29.79,
-      "trades_24h": 35158,
-      "age_hours": 291,
+      "price_usd": "0.0008228",
+      "liquidity_usd": 56451.55,
+      "volume_24h": 100860.71,
+      "change_24h": -31.6,
+      "trades_24h": 38975,
+      "age_hours": 297,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 808313,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "WASTED",
-      "symbol": "WASTED",
-      "address": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
-      "price_usd": "0.0003171",
-      "liquidity_usd": 52953.94,
-      "volume_24h": 14065.47,
-      "change_24h": -4.78,
-      "trades_24h": 621,
-      "age_hours": 1208,
-      "url": "https://dexscreener.com/solana/tt7dks9yjjzj1fwmgopmkbmdrezzymamrhodcgdfwqn",
-      "market_cap": 311177,
+      "market_cap": 822877,
       "strategies": [
         "baseline"
       ]
@@ -89,14 +75,14 @@
       "name": "Jimmy Rustles",
       "symbol": "JIMMY",
       "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-      "price_usd": "0.0002398",
-      "liquidity_usd": 47941,
-      "volume_24h": 84256.45,
-      "change_24h": -14.35,
-      "trades_24h": 2929,
-      "age_hours": 629,
+      "price_usd": "0.0001916",
+      "liquidity_usd": 42555.29,
+      "volume_24h": 64390.76,
+      "change_24h": -37.17,
+      "trades_24h": 2497,
+      "age_hours": 634,
       "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
-      "market_cap": 224007,
+      "market_cap": 178928,
       "strategies": [
         "baseline"
       ]
@@ -105,30 +91,14 @@
       "name": "So Did Jesus",
       "symbol": "Jesus",
       "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0001490",
-      "liquidity_usd": 35088,
-      "volume_24h": 72043.72,
-      "change_24h": -24.91,
-      "trades_24h": 1896,
-      "age_hours": 380,
+      "price_usd": "0.0001812",
+      "liquidity_usd": 38612.63,
+      "volume_24h": 62411.58,
+      "change_24h": -5.97,
+      "trades_24h": 1820,
+      "age_hours": 386,
       "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 148928,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Roaring Kitty",
-      "symbol": "Donut",
-      "address": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
-      "price_usd": "0.0001422",
-      "liquidity_usd": 25739.14,
-      "volume_24h": 247368.62,
-      "change_24h": 115,
-      "trades_24h": 6413,
-      "age_hours": 40,
-      "url": "https://dexscreener.com/solana/6x8rjyhh3qnjjhgoscyvqyk6f7spwj7gv3rpiemglrvo",
-      "market_cap": 142287,
+      "market_cap": 181052,
       "strategies": [
         "baseline"
       ]

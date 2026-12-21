@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21 06:03 UTC",
-  "scanned": 47,
-  "passed": 4,
+  "updated": "2026-12-21 15:24 UTC",
+  "scanned": 33,
+  "passed": 2,
   "rejection_reasons": {
-    "low liquidity": 39,
-    "too new": 37,
-    "thin liquidity vs market cap": 20,
-    "low volume": 8,
-    "few trades": 3
+    "low liquidity": 27,
+    "too new": 26,
+    "thin liquidity vs market cap": 15,
+    "low volume": 4,
+    "few trades": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,62 +42,31 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002393",
-      "liquidity_usd": 178638.89,
-      "volume_24h": 87749.2,
-      "change_24h": -28.35,
-      "trades_24h": 775,
-      "age_hours": 1812,
+      "price_usd": "0.002625",
+      "liquidity_usd": 187265.07,
+      "volume_24h": 112100.15,
+      "change_24h": -16.96,
+      "trades_24h": 1032,
+      "age_hours": 1821,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2255880,
+      "market_cap": 2474684,
       "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Nyan Cat",
-      "symbol": "NYAN",
-      "address": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump",
-      "price_usd": "0.0005471",
-      "liquidity_usd": 80511.34,
-      "volume_24h": 18402.61,
-      "change_24h": 16.96,
-      "trades_24h": 1649,
-      "age_hours": 9335,
-      "url": "https://dexscreener.com/solana/earqg8vqp8xrjx9hpkk46rbwpk3b55uyqkzwu9b4rdk2",
-      "market_cap": 485799,
-      "strategies": [
-        "baseline"
+        "baseline",
+        "medium_risk"
       ]
     },
     {
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.0008017",
-      "liquidity_usd": 55257.27,
-      "volume_24h": 32470.66,
-      "change_24h": -2.12,
-      "trades_24h": 31720,
-      "age_hours": 320,
+      "price_usd": "0.0007512",
+      "liquidity_usd": 52835.84,
+      "volume_24h": 55153.7,
+      "change_24h": -14.18,
+      "trades_24h": 31731,
+      "age_hours": 329,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 801800,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "So Did Jesus",
-      "symbol": "Jesus",
-      "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0001279",
-      "liquidity_usd": 32331,
-      "volume_24h": 57918.74,
-      "change_24h": -28.29,
-      "trades_24h": 1578,
-      "age_hours": 409,
-      "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 127860,
+      "market_cap": 751252,
       "strategies": [
         "baseline"
       ]

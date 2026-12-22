@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-22 17:51 UTC",
-  "scanned": 40,
+  "updated": "2026-12-22 22:48 UTC",
+  "scanned": 46,
   "passed": 6,
   "rejection_reasons": {
-    "low liquidity": 32,
-    "too new": 27,
+    "low liquidity": 36,
+    "too new": 32,
+    "thin liquidity vs market cap": 13,
     "low volume": 7,
-    "thin liquidity vs market cap": 9,
-    "buys but no sells": 1,
-    "few trades": 3
+    "few trades": 4,
+    "unknown age": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -43,62 +43,46 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002668",
-      "liquidity_usd": 188947.97,
-      "volume_24h": 64125.44,
-      "change_24h": 6.03,
-      "trades_24h": 981,
-      "age_hours": 1847,
+      "price_usd": "0.003068",
+      "liquidity_usd": 202857.29,
+      "volume_24h": 73292.58,
+      "change_24h": 18.88,
+      "trades_24h": 971,
+      "age_hours": 1852,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2514827,
+      "market_cap": 2891549,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Rizzmas",
-      "symbol": "Rizzmas",
-      "address": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-      "price_usd": "0.0000006492",
-      "liquidity_usd": 142486.37,
-      "volume_24h": 26066.24,
-      "change_24h": -8.89,
-      "trades_24h": 941,
-      "age_hours": 26256,
-      "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-      "market_cap": 322473,
+      "name": "three.ws",
+      "symbol": "three",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "price_usd": "0.0006659",
+      "liquidity_usd": 142767.05,
+      "volume_24h": 79210.26,
+      "change_24h": 19.31,
+      "trades_24h": 4321,
+      "age_hours": 5704,
+      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+      "market_cap": 665659,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Banthropic",
-      "symbol": "BANTHROPIC",
-      "address": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-      "price_usd": "0.001015",
-      "liquidity_usd": 71222.14,
-      "volume_24h": 2069796.54,
-      "change_24h": -29.33,
-      "trades_24h": 277491,
-      "age_hours": 43,
-      "url": "https://dexscreener.com/solana/h6r7sciasx8j79avcy3slk7pnwvjnsn889qzhvoqupqt",
-      "market_cap": 1015433,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Meowchiavelli",
-      "symbol": "MEOWCIA",
-      "address": "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump",
-      "price_usd": "0.0008632",
-      "liquidity_usd": 60454.34,
-      "volume_24h": 151965.46,
-      "change_24h": 42.1,
-      "trades_24h": 3804,
-      "age_hours": 73,
-      "url": "https://dexscreener.com/solana/2zi5wrnfbvjuiktmz8wqnobmdlysry4x7usmektrfqqm",
-      "market_cap": 862886,
+      "name": "Fapcoin",
+      "symbol": "Fapcoin",
+      "address": "8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump",
+      "price_usd": "0.001827",
+      "liquidity_usd": 126170.38,
+      "volume_24h": 32194.62,
+      "change_24h": 2.58,
+      "trades_24h": 40028,
+      "age_hours": 10342,
+      "url": "https://dexscreener.com/solana/aypfy111g9nt1jvunymtjd9is2m8c3pbveosmx9echeu",
+      "market_cap": 1810723,
       "strategies": [
         "baseline"
       ]
@@ -107,30 +91,47 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.0008976",
-      "liquidity_usd": 56148.97,
-      "volume_24h": 48110.8,
-      "change_24h": 21.66,
-      "trades_24h": 33622,
-      "age_hours": 355,
+      "price_usd": "0.001157",
+      "liquidity_usd": 74374.12,
+      "volume_24h": 58039.87,
+      "change_24h": 33.77,
+      "trades_24h": 33249,
+      "age_hours": 360,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 897646,
+      "market_cap": 1157573,
       "strategies": [
-        "baseline"
+        "baseline",
+        "medium_risk"
       ]
     },
     {
       "name": "So Did Jesus",
       "symbol": "Jesus",
       "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0001550",
-      "liquidity_usd": 35334.74,
-      "volume_24h": 95626.69,
-      "change_24h": 29.38,
-      "trades_24h": 4281,
-      "age_hours": 444,
+      "price_usd": "0.0001851",
+      "liquidity_usd": 40093.73,
+      "volume_24h": 91669.31,
+      "change_24h": 20.09,
+      "trades_24h": 5411,
+      "age_hours": 449,
       "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 154910,
+      "market_cap": 185000,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Sadcat",
+      "symbol": "SADCAT",
+      "address": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump",
+      "price_usd": "0.0001696",
+      "liquidity_usd": 26704.77,
+      "volume_24h": 31249.18,
+      "change_24h": 138,
+      "trades_24h": 671,
+      "age_hours": 486,
+      "url": "https://dexscreener.com/solana/aecunxxhewmwezmqjprfaa4npwv2j5y4bvba3dphat1l",
+      "market_cap": 169372,
       "strategies": [
         "baseline"
       ]

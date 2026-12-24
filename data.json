@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-24 09:25 UTC",
-  "scanned": 39,
-  "passed": 2,
+  "updated": "2026-12-24 16:44 UTC",
+  "scanned": 41,
+  "passed": 3,
   "rejection_reasons": {
-    "too new": 27,
-    "low liquidity": 36,
-    "thin liquidity vs market cap": 7,
-    "low volume": 5,
-    "unknown age": 1,
-    "few trades": 1
+    "low liquidity": 35,
+    "too new": 29,
+    "thin liquidity vs market cap": 14,
+    "low volume": 8,
+    "few trades": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -40,35 +39,52 @@
   },
   "candidates": [
     {
-      "name": "ZOGE",
-      "symbol": "ZOGE",
-      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.0009886",
-      "liquidity_usd": 65146.7,
-      "volume_24h": 39661.96,
-      "change_24h": -10.05,
-      "trades_24h": 32330,
-      "age_hours": 395,
-      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 988631,
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003959",
+      "liquidity_usd": 231127.23,
+      "volume_24h": 88862.66,
+      "change_24h": 16.42,
+      "trades_24h": 991,
+      "age_hours": 1894,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3731021,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Odall markets",
-      "symbol": "ODALL",
-      "address": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-      "price_usd": "0.0006910",
-      "liquidity_usd": 58150.18,
-      "volume_24h": 45968.92,
-      "change_24h": 8.13,
-      "trades_24h": 440,
-      "age_hours": 204,
-      "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-      "market_cap": 691075,
+      "name": "testicle",
+      "symbol": "testicle",
+      "address": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
+      "price_usd": "0.0003222",
+      "liquidity_usd": 121616.99,
+      "volume_24h": 49527.4,
+      "change_24h": 7.52,
+      "trades_24h": 2259,
+      "age_hours": 8837,
+      "url": "https://dexscreener.com/solana/e616wshksjxnytocexylhnwxyyrafqs1rtqz1gz9zduk",
+      "market_cap": 322256,
       "strategies": [
         "baseline"
+      ]
+    },
+    {
+      "name": "ZOGE",
+      "symbol": "ZOGE",
+      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "price_usd": "0.001384",
+      "liquidity_usd": 79572.3,
+      "volume_24h": 82326.95,
+      "change_24h": 26.35,
+      "trades_24h": 32677,
+      "age_hours": 402,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+      "market_cap": 1384422,
+      "strategies": [
+        "baseline",
+        "medium_risk"
       ]
     }
   ]

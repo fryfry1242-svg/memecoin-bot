@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24 21:38 UTC",
-  "scanned": 48,
+  "updated": "2026-12-25 01:52 UTC",
+  "scanned": 49,
   "passed": 5,
   "rejection_reasons": {
+    "too new": 36,
     "low liquidity": 39,
-    "low volume": 7,
-    "too new": 35,
-    "thin liquidity vs market cap": 14,
-    "few trades": 3
+    "thin liquidity vs market cap": 10,
+    "low volume": 6,
+    "few trades": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,17 +39,17 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003983",
-      "liquidity_usd": 231880.25,
-      "volume_24h": 88294.16,
-      "change_24h": 13.18,
-      "trades_24h": 948,
-      "age_hours": 1899,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3753739,
+      "name": "three.ws",
+      "symbol": "three",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "price_usd": "0.0008485",
+      "liquidity_usd": 161431.53,
+      "volume_24h": 98961.14,
+      "change_24h": 45.27,
+      "trades_24h": 5547,
+      "age_hours": 5755,
+      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+      "market_cap": 848185,
       "strategies": [
         "baseline"
       ]
@@ -58,14 +58,14 @@
       "name": "testicle",
       "symbol": "testicle",
       "address": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
-      "price_usd": "0.0002960",
-      "liquidity_usd": 115336.79,
-      "volume_24h": 45919.28,
-      "change_24h": 9.65,
-      "trades_24h": 2270,
-      "age_hours": 8842,
+      "price_usd": "0.0002870",
+      "liquidity_usd": 114579.52,
+      "volume_24h": 41396.34,
+      "change_24h": 0.9,
+      "trades_24h": 1742,
+      "age_hours": 8846,
       "url": "https://dexscreener.com/solana/e616wshksjxnytocexylhnwxyyrafqs1rtqz1gz9zduk",
-      "market_cap": 296033,
+      "market_cap": 287038,
       "strategies": [
         "baseline"
       ]
@@ -74,14 +74,14 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001365",
-      "liquidity_usd": 78132.1,
-      "volume_24h": 94809.86,
-      "change_24h": 26.75,
-      "trades_24h": 32879,
-      "age_hours": 407,
+      "price_usd": "0.001488",
+      "liquidity_usd": 84418.19,
+      "volume_24h": 113485.39,
+      "change_24h": 48.91,
+      "trades_24h": 34081,
+      "age_hours": 411,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1365298,
+      "market_cap": 1488239,
       "strategies": [
         "baseline",
         "medium_risk"
@@ -91,14 +91,14 @@
       "name": "Alpie",
       "symbol": "PIE",
       "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-      "price_usd": "0.6614",
-      "liquidity_usd": 60223.18,
-      "volume_24h": 26655.9,
-      "change_24h": 55.65,
-      "trades_24h": 158,
-      "age_hours": 8267,
+      "price_usd": "0.8128",
+      "liquidity_usd": 66762.64,
+      "volume_24h": 30475.45,
+      "change_24h": 88.22,
+      "trades_24h": 196,
+      "age_hours": 8271,
       "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
-      "market_cap": 314152,
+      "market_cap": 386082,
       "strategies": [
         "baseline"
       ]
@@ -107,14 +107,14 @@
       "name": "So Did Jesus",
       "symbol": "Jesus",
       "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0001724",
-      "liquidity_usd": 38685.13,
-      "volume_24h": 111082.13,
-      "change_24h": 15.39,
-      "trades_24h": 3079,
-      "age_hours": 496,
+      "price_usd": "0.0001508",
+      "liquidity_usd": 36504.63,
+      "volume_24h": 126533.94,
+      "change_24h": 0.95,
+      "trades_24h": 3420,
+      "age_hours": 500,
       "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 172231,
+      "market_cap": 150682,
       "strategies": [
         "baseline"
       ]

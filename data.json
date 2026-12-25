@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-25 08:41 UTC",
+  "updated": "2026-12-25 15:59 UTC",
   "scanned": 36,
-  "passed": 3,
+  "passed": 7,
   "rejection_reasons": {
-    "too new": 26,
-    "low liquidity": 26,
-    "low volume": 6,
-    "thin liquidity vs market cap": 15,
-    "buys but no sells": 1,
+    "low liquidity": 29,
+    "too new": 24,
+    "thin liquidity vs market cap": 8,
+    "low volume": 3,
     "few trades": 2
   },
   "rules": [
@@ -40,17 +39,33 @@
   },
   "candidates": [
     {
-      "name": "three.ws",
-      "symbol": "three",
-      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0007197",
-      "liquidity_usd": 149279.1,
-      "volume_24h": 133680.17,
-      "change_24h": 20.11,
-      "trades_24h": 15226,
-      "age_hours": 5762,
-      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 719473,
+      "name": "Alpie",
+      "symbol": "PIE",
+      "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
+      "price_usd": "1.66",
+      "liquidity_usd": 95484.84,
+      "volume_24h": 79784.2,
+      "change_24h": 209,
+      "trades_24h": 498,
+      "age_hours": 8285,
+      "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
+      "market_cap": 789734,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Imagine Game Studio",
+      "symbol": "Imagine",
+      "address": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
+      "price_usd": "0.001045",
+      "liquidity_usd": 92713.89,
+      "volume_24h": 665617.61,
+      "change_24h": -2.08,
+      "trades_24h": 9192,
+      "age_hours": 3189,
+      "url": "https://dexscreener.com/solana/4uuzpgttnksnd8cwad3wxsxpcppxckvoywykhldfmon1",
+      "market_cap": 990719,
       "strategies": [
         "baseline"
       ]
@@ -59,31 +74,79 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001623",
-      "liquidity_usd": 88862.23,
-      "volume_24h": 177775.37,
-      "change_24h": 64.35,
-      "trades_24h": 34366,
-      "age_hours": 418,
+      "price_usd": "0.001657",
+      "liquidity_usd": 88528.38,
+      "volume_24h": 162323.47,
+      "change_24h": 9.38,
+      "trades_24h": 34348,
+      "age_hours": 425,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1623187,
+      "market_cap": 1657315,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
+      "name": "ZecTerminal",
+      "symbol": "ZECT",
+      "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+      "price_usd": "0.0004496",
+      "liquidity_usd": 66270.83,
+      "volume_24h": 1284698.42,
+      "change_24h": 142,
+      "trades_24h": 21925,
+      "age_hours": 31,
+      "url": "https://dexscreener.com/solana/bd78xdvytnxagbcyttgisnmy6pmz5kdmtuzvdlqib5mf",
+      "market_cap": 429383,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "tech.fun",
+      "symbol": "TECH",
+      "address": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
+      "price_usd": "0.0003860",
+      "liquidity_usd": 46587.73,
+      "volume_24h": 49211.48,
+      "change_24h": 28.33,
+      "trades_24h": 379,
+      "age_hours": 428,
+      "url": "https://dexscreener.com/solana/efsvdjs2prngc3scwzz7qfxzghb6ecwat4bw8rik7kue",
+      "market_cap": 337821,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
       "name": "So Did Jesus",
       "symbol": "Jesus",
       "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "price_usd": "0.0001613",
-      "liquidity_usd": 37954.42,
-      "volume_24h": 131546.14,
-      "change_24h": 10.29,
-      "trades_24h": 3501,
-      "age_hours": 507,
+      "price_usd": "0.0001051",
+      "liquidity_usd": 30311.45,
+      "volume_24h": 171888.74,
+      "change_24h": -18.16,
+      "trades_24h": 4287,
+      "age_hours": 514,
       "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-      "market_cap": 161234,
+      "market_cap": 105076,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "CatMas",
+      "symbol": "CATMAS",
+      "address": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
+      "price_usd": "0.0002013",
+      "liquidity_usd": 30133.25,
+      "volume_24h": 365787.64,
+      "change_24h": 16855,
+      "trades_24h": 5840,
+      "age_hours": 93,
+      "url": "https://dexscreener.com/solana/hvtbbrmpnchrebgpskbwdcprx3m5dfadu9cgmftdg8ds",
+      "market_cap": 201377,
       "strategies": [
         "baseline"
       ]

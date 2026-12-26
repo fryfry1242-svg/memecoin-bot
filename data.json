@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26 19:07 UTC",
-  "scanned": 41,
-  "passed": 6,
+  "updated": "2026-12-26 22:47 UTC",
+  "scanned": 43,
+  "passed": 4,
   "rejection_reasons": {
-    "low liquidity": 31,
-    "too new": 23,
-    "thin liquidity vs market cap": 11,
-    "low volume": 6,
+    "low liquidity": 35,
+    "too new": 24,
+    "thin liquidity vs market cap": 12,
+    "low volume": 5,
     "few trades": 1
   },
   "rules": [
@@ -39,17 +39,33 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003728",
-      "liquidity_usd": 224410.2,
-      "volume_24h": 27982.77,
-      "change_24h": -7.23,
-      "trades_24h": 393,
-      "age_hours": 1945,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3513850,
+      "name": "three.ws",
+      "symbol": "three",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "price_usd": "0.0006629",
+      "liquidity_usd": 141417.44,
+      "volume_24h": 136818.1,
+      "change_24h": -22.96,
+      "trades_24h": 13358,
+      "age_hours": 5800,
+      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+      "market_cap": 662736,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Alpie",
+      "symbol": "PIE",
+      "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
+      "price_usd": "1.53",
+      "liquidity_usd": 91916.4,
+      "volume_24h": 113266.35,
+      "change_24h": -24.36,
+      "trades_24h": 694,
+      "age_hours": 8316,
+      "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
+      "market_cap": 730931,
       "strategies": [
         "baseline"
       ]
@@ -58,64 +74,14 @@
       "name": "Imagine Game Studio",
       "symbol": "Imagine",
       "address": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
-      "price_usd": "0.001160",
-      "liquidity_usd": 98019.76,
-      "volume_24h": 308504.38,
-      "change_24h": 37.45,
-      "trades_24h": 4698,
-      "age_hours": 3216,
+      "price_usd": "0.0009724",
+      "liquidity_usd": 89377.57,
+      "volume_24h": 266994.73,
+      "change_24h": 1.13,
+      "trades_24h": 4260,
+      "age_hours": 3220,
       "url": "https://dexscreener.com/solana/4uuzpgttnksnd8cwad3wxsxpcppxckvoywykhldfmon1",
-      "market_cap": 1100196,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "ZOGE",
-      "symbol": "ZOGE",
-      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001917",
-      "liquidity_usd": 96169.25,
-      "volume_24h": 99942.74,
-      "change_24h": 16.15,
-      "trades_24h": 33459,
-      "age_hours": 453,
-      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1917834,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "Alpie",
-      "symbol": "PIE",
-      "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-      "price_usd": "1.61",
-      "liquidity_usd": 94139.62,
-      "volume_24h": 167054.76,
-      "change_24h": 8.83,
-      "trades_24h": 1023,
-      "age_hours": 8313,
-      "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
-      "market_cap": 766717,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "ZecTerminal",
-      "symbol": "ZECT",
-      "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-      "price_usd": "0.00007715",
-      "liquidity_usd": 26896.83,
-      "volume_24h": 320142.85,
-      "change_24h": -72.75,
-      "trades_24h": 7293,
-      "age_hours": 58,
-      "url": "https://dexscreener.com/solana/bd78xdvytnxagbcyttgisnmy6pmz5kdmtuzvdlqib5mf",
-      "market_cap": 76580,
+      "market_cap": 921690,
       "strategies": [
         "baseline"
       ]
@@ -124,14 +90,14 @@
       "name": "Litterbook",
       "symbol": "LITT",
       "address": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
-      "price_usd": "0.0001604",
-      "liquidity_usd": 25217.95,
-      "volume_24h": 20919.62,
-      "change_24h": 63.9,
-      "trades_24h": 870,
-      "age_hours": 133,
+      "price_usd": "0.0001860",
+      "liquidity_usd": 27163.19,
+      "volume_24h": 23734.41,
+      "change_24h": 69.04,
+      "trades_24h": 881,
+      "age_hours": 137,
       "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
-      "market_cap": 160181,
+      "market_cap": 185768,
       "strategies": [
         "baseline"
       ]

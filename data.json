@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-27 09:15 UTC",
+  "updated": "2026-12-27 16:21 UTC",
   "scanned": 37,
   "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 32,
-    "too new": 29,
+    "low liquidity": 34,
+    "too new": 27,
+    "low volume": 5,
     "thin liquidity vs market cap": 11,
-    "few trades": 5,
-    "low volume": 8
+    "unknown age": 1,
+    "few trades": 3
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,30 +43,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003229",
-      "liquidity_usd": 208749.06,
-      "volume_24h": 36514.93,
-      "change_24h": -15.33,
-      "trades_24h": 469,
-      "age_hours": 1959,
+      "price_usd": "0.003121",
+      "liquidity_usd": 205172.52,
+      "volume_24h": 35469.17,
+      "change_24h": -17.3,
+      "trades_24h": 473,
+      "age_hours": 1966,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3043929,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "three.ws",
-      "symbol": "three",
-      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0006606",
-      "liquidity_usd": 141919.68,
-      "volume_24h": 77658.33,
-      "change_24h": -2.27,
-      "trades_24h": 17426,
-      "age_hours": 5810,
-      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 660447,
+      "market_cap": 2941388,
       "strategies": [
         "baseline"
       ]
@@ -74,17 +59,32 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001724",
-      "liquidity_usd": 91825.69,
-      "volume_24h": 95997.05,
-      "change_24h": 3.06,
-      "trades_24h": 32150,
-      "age_hours": 467,
+      "price_usd": "0.002002",
+      "liquidity_usd": 98848.35,
+      "volume_24h": 116230.98,
+      "change_24h": 7.82,
+      "trades_24h": 32221,
+      "age_hours": 474,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1724411,
+      "market_cap": 2002254,
       "strategies": [
-        "baseline",
-        "medium_risk"
+        "baseline"
+      ]
+    },
+    {
+      "name": "Alpie",
+      "symbol": "PIE",
+      "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
+      "price_usd": "1.57",
+      "liquidity_usd": 92880.59,
+      "volume_24h": 31463.48,
+      "change_24h": -19.97,
+      "trades_24h": 237,
+      "age_hours": 8334,
+      "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
+      "market_cap": 746344,
+      "strategies": [
+        "baseline"
       ]
     }
   ]

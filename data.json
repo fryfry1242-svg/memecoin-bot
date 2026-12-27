@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-27 16:21 UTC",
-  "scanned": 37,
+  "updated": "2026-12-27 20:52 UTC",
+  "scanned": 43,
   "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 34,
-    "too new": 27,
-    "low volume": 5,
-    "thin liquidity vs market cap": 11,
-    "unknown age": 1,
-    "few trades": 3
+    "low liquidity": 40,
+    "too new": 32,
+    "thin liquidity vs market cap": 18,
+    "low volume": 3,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -40,49 +39,50 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003121",
-      "liquidity_usd": 205172.52,
-      "volume_24h": 35469.17,
-      "change_24h": -17.3,
-      "trades_24h": 473,
-      "age_hours": 1966,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2941388,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.002002",
-      "liquidity_usd": 98848.35,
-      "volume_24h": 116230.98,
-      "change_24h": 7.82,
-      "trades_24h": 32221,
-      "age_hours": 474,
+      "price_usd": "0.001852",
+      "liquidity_usd": 94810.09,
+      "volume_24h": 120659.14,
+      "change_24h": -6.32,
+      "trades_24h": 32318,
+      "age_hours": 478,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 2002254,
+      "market_cap": 1852501,
       "strategies": [
-        "baseline"
+        "baseline",
+        "medium_risk"
       ]
     },
     {
       "name": "Alpie",
       "symbol": "PIE",
       "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-      "price_usd": "1.57",
-      "liquidity_usd": 92880.59,
-      "volume_24h": 31463.48,
-      "change_24h": -19.97,
-      "trades_24h": 237,
-      "age_hours": 8334,
+      "price_usd": "1.29",
+      "liquidity_usd": 84208.99,
+      "volume_24h": 31700.48,
+      "change_24h": -16.93,
+      "trades_24h": 212,
+      "age_hours": 8338,
       "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
-      "market_cap": 746344,
+      "market_cap": 613923,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Litterbook",
+      "symbol": "LITT",
+      "address": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+      "price_usd": "0.0002785",
+      "liquidity_usd": 33729.57,
+      "volume_24h": 25429.34,
+      "change_24h": 50.4,
+      "trades_24h": 767,
+      "age_hours": 159,
+      "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
+      "market_cap": 278148,
       "strategies": [
         "baseline"
       ]

@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-26 22:47 UTC",
-  "scanned": 43,
-  "passed": 4,
+  "updated": "2026-12-27 02:18 UTC",
+  "scanned": 48,
+  "passed": 5,
   "rejection_reasons": {
-    "low liquidity": 35,
-    "too new": 24,
-    "thin liquidity vs market cap": 12,
+    "low liquidity": 40,
+    "too new": 31,
+    "thin liquidity vs market cap": 15,
     "low volume": 5,
+    "unknown age": 1,
     "few trades": 1
   },
   "rules": [
@@ -39,33 +40,33 @@
   },
   "candidates": [
     {
-      "name": "three.ws",
-      "symbol": "three",
-      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0006629",
-      "liquidity_usd": 141417.44,
-      "volume_24h": 136818.1,
-      "change_24h": -22.96,
-      "trades_24h": 13358,
-      "age_hours": 5800,
-      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 662736,
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003472",
+      "liquidity_usd": 216514.52,
+      "volume_24h": 31762.08,
+      "change_24h": -10.37,
+      "trades_24h": 398,
+      "age_hours": 1952,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3272698,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Alpie",
-      "symbol": "PIE",
-      "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-      "price_usd": "1.53",
-      "liquidity_usd": 91916.4,
-      "volume_24h": 113266.35,
-      "change_24h": -24.36,
-      "trades_24h": 694,
-      "age_hours": 8316,
-      "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
-      "market_cap": 730931,
+      "name": "three.ws",
+      "symbol": "three",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "price_usd": "0.0006986",
+      "liquidity_usd": 144894.48,
+      "volume_24h": 107110.42,
+      "change_24h": -6.09,
+      "trades_24h": 13005,
+      "age_hours": 5803,
+      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+      "market_cap": 698407,
       "strategies": [
         "baseline"
       ]
@@ -74,30 +75,48 @@
       "name": "Imagine Game Studio",
       "symbol": "Imagine",
       "address": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
-      "price_usd": "0.0009724",
-      "liquidity_usd": 89377.57,
-      "volume_24h": 266994.73,
-      "change_24h": 1.13,
-      "trades_24h": 4260,
-      "age_hours": 3220,
+      "price_usd": "0.001072",
+      "liquidity_usd": 93791.43,
+      "volume_24h": 239254.5,
+      "change_24h": -18.24,
+      "trades_24h": 3910,
+      "age_hours": 3223,
       "url": "https://dexscreener.com/solana/4uuzpgttnksnd8cwad3wxsxpcppxckvoywykhldfmon1",
-      "market_cap": 921690,
+      "market_cap": 1016657,
       "strategies": [
-        "baseline"
+        "baseline",
+        "medium_risk"
+      ]
+    },
+    {
+      "name": "ZOGE",
+      "symbol": "ZOGE",
+      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "price_usd": "0.001825",
+      "liquidity_usd": 93621.4,
+      "volume_24h": 104486.45,
+      "change_24h": -3.18,
+      "trades_24h": 32255,
+      "age_hours": 460,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+      "market_cap": 1825703,
+      "strategies": [
+        "baseline",
+        "medium_risk"
       ]
     },
     {
       "name": "Litterbook",
       "symbol": "LITT",
       "address": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
-      "price_usd": "0.0001860",
-      "liquidity_usd": 27163.19,
-      "volume_24h": 23734.41,
-      "change_24h": 69.04,
-      "trades_24h": 881,
-      "age_hours": 137,
+      "price_usd": "0.0001712",
+      "liquidity_usd": 26000.67,
+      "volume_24h": 22468.59,
+      "change_24h": 36.7,
+      "trades_24h": 822,
+      "age_hours": 141,
       "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
-      "market_cap": 185768,
+      "market_cap": 171008,
       "strategies": [
         "baseline"
       ]

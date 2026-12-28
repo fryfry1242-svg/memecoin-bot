@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-27 20:52 UTC",
-  "scanned": 43,
-  "passed": 3,
+  "updated": "2026-12-28 00:42 UTC",
+  "scanned": 37,
+  "passed": 2,
   "rejection_reasons": {
-    "low liquidity": 40,
-    "too new": 32,
-    "thin liquidity vs market cap": 18,
-    "low volume": 3,
-    "few trades": 1
+    "low liquidity": 32,
+    "too new": 30,
+    "thin liquidity vs market cap": 12,
+    "low volume": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,47 +41,31 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001852",
-      "liquidity_usd": 94810.09,
-      "volume_24h": 120659.14,
-      "change_24h": -6.32,
-      "trades_24h": 32318,
-      "age_hours": 478,
+      "price_usd": "0.001888",
+      "liquidity_usd": 94863.33,
+      "volume_24h": 111761.94,
+      "change_24h": 4.93,
+      "trades_24h": 34638,
+      "age_hours": 482,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1852501,
+      "market_cap": 1888801,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
-      "name": "Alpie",
-      "symbol": "PIE",
-      "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-      "price_usd": "1.29",
-      "liquidity_usd": 84208.99,
-      "volume_24h": 31700.48,
-      "change_24h": -16.93,
-      "trades_24h": 212,
-      "age_hours": 8338,
-      "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
-      "market_cap": 613923,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "Litterbook",
       "symbol": "LITT",
       "address": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
-      "price_usd": "0.0002785",
-      "liquidity_usd": 33729.57,
-      "volume_24h": 25429.34,
-      "change_24h": 50.4,
-      "trades_24h": 767,
-      "age_hours": 159,
+      "price_usd": "0.0002488",
+      "liquidity_usd": 31574.02,
+      "volume_24h": 25081.57,
+      "change_24h": 31.41,
+      "trades_24h": 770,
+      "age_hours": 163,
       "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
-      "market_cap": 278148,
+      "market_cap": 248461,
       "strategies": [
         "baseline"
       ]

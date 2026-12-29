@@ -1,12 +1,14 @@
 {
-  "updated": "2026-12-28 18:05 UTC",
-  "scanned": 38,
-  "passed": 3,
+  "updated": "2026-12-29 01:55 UTC",
+  "scanned": 42,
+  "passed": 7,
   "rejection_reasons": {
     "low liquidity": 33,
-    "too new": 29,
-    "thin liquidity vs market cap": 13,
-    "low volume": 1
+    "too new": 30,
+    "thin liquidity vs market cap": 18,
+    "unknown age": 1,
+    "low volume": 2,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -41,14 +43,14 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.002971",
-      "liquidity_usd": 200258.9,
-      "volume_24h": 51607.59,
-      "change_24h": -6.38,
-      "trades_24h": 459,
-      "age_hours": 1992,
+      "price_usd": "0.003120",
+      "liquidity_usd": 205273.91,
+      "volume_24h": 39982.24,
+      "change_24h": -3.13,
+      "trades_24h": 477,
+      "age_hours": 1999,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 2800764,
+      "market_cap": 2940237,
       "strategies": [
         "baseline"
       ]
@@ -57,14 +59,14 @@
       "name": "three.ws",
       "symbol": "three",
       "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0007322",
-      "liquidity_usd": 148052.56,
-      "volume_24h": 112468.13,
-      "change_24h": 17.31,
-      "trades_24h": 17323,
-      "age_hours": 5843,
+      "price_usd": "0.0006907",
+      "liquidity_usd": 144926.69,
+      "volume_24h": 115564.76,
+      "change_24h": 11.99,
+      "trades_24h": 23231,
+      "age_hours": 5851,
       "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 732022,
+      "market_cap": 688430,
       "strategies": [
         "baseline"
       ]
@@ -73,17 +75,81 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001599",
-      "liquidity_usd": 87309.37,
-      "volume_24h": 84622.31,
-      "change_24h": -17.56,
-      "trades_24h": 34421,
-      "age_hours": 500,
+      "price_usd": "0.001761",
+      "liquidity_usd": 93363.33,
+      "volume_24h": 68648.64,
+      "change_24h": -5.01,
+      "trades_24h": 30670,
+      "age_hours": 507,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1599784,
+      "market_cap": 1761056,
       "strategies": [
         "baseline",
         "medium_risk"
+      ]
+    },
+    {
+      "name": "PCT",
+      "symbol": "PCT",
+      "address": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+      "price_usd": "0.0005260",
+      "liquidity_usd": 57598.75,
+      "volume_24h": 2265800.54,
+      "change_24h": 334,
+      "trades_24h": 52025,
+      "age_hours": 25,
+      "url": "https://dexscreener.com/solana/gt1cci1w3heafrivjeqcddas4hckc5vzcbkzatqkcdfp",
+      "market_cap": 519226,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "PROJECT 486",
+      "symbol": "486",
+      "address": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
+      "price_usd": "0.0003157",
+      "liquidity_usd": 42684.33,
+      "volume_24h": 201403.03,
+      "change_24h": -1.69,
+      "trades_24h": 3817,
+      "age_hours": 2053,
+      "url": "https://dexscreener.com/solana/gkh1tqpmvuby3zswpspbbptktrfkh4tkykaabqw944km",
+      "market_cap": 307378,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "PepePad",
+      "symbol": "PEPAD",
+      "address": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe",
+      "price_usd": "0.0003051",
+      "liquidity_usd": 36036.92,
+      "volume_24h": 19780.13,
+      "change_24h": 13.33,
+      "trades_24h": 8193,
+      "age_hours": 116,
+      "url": "https://dexscreener.com/solana/5q6p8ocuwhdubjqdbakcospwznefd6qzzv9cy8mycdsb",
+      "market_cap": 305167,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "Rebase Cash",
+      "symbol": "reCash",
+      "address": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP",
+      "price_usd": "3.39",
+      "liquidity_usd": 27480.52,
+      "volume_24h": 28309.77,
+      "change_24h": 27.82,
+      "trades_24h": 455,
+      "age_hours": 26,
+      "url": "https://dexscreener.com/solana/euvrtxjedggmmopyf28ftqsvkhymdmyqjpe12w9a2yw1",
+      "market_cap": 33989,
+      "strategies": [
+        "baseline"
       ]
     }
   ]

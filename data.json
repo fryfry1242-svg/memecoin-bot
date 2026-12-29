@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29 17:20 UTC",
-  "scanned": 38,
-  "passed": 4,
+  "updated": "2026-12-29 22:47 UTC",
+  "scanned": 43,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 30,
-    "too new": 28,
-    "thin liquidity vs market cap": 8,
+    "low liquidity": 34,
+    "too new": 37,
+    "thin liquidity vs market cap": 12,
     "low volume": 3,
-    "few trades": 2
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,50 +39,33 @@
   },
   "candidates": [
     {
-      "name": "three.ws",
-      "symbol": "three",
-      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0006920",
-      "liquidity_usd": 144477.11,
-      "volume_24h": 65443.08,
-      "change_24h": -5.21,
-      "trades_24h": 26948,
-      "age_hours": 5866,
-      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 689735,
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003442",
+      "liquidity_usd": 215833.7,
+      "volume_24h": 44586.96,
+      "change_24h": 6.64,
+      "trades_24h": 542,
+      "age_hours": 2020,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3243965,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "ZOGE",
-      "symbol": "ZOGE",
-      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001829",
-      "liquidity_usd": 97870.65,
-      "volume_24h": 50815.77,
-      "change_24h": 4.55,
-      "trades_24h": 26299,
-      "age_hours": 523,
-      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1829815,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
-      "name": "PCT",
-      "symbol": "PCT",
-      "address": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-      "price_usd": "0.0003240",
-      "liquidity_usd": 45546.86,
-      "volume_24h": 995203.92,
-      "change_24h": -26.93,
-      "trades_24h": 18653,
-      "age_hours": 40,
-      "url": "https://dexscreener.com/solana/gt1cci1w3heafrivjeqcddas4hckc5vzcbkzatqkcdfp",
-      "market_cap": 319890,
+      "name": "three.ws",
+      "symbol": "three",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "price_usd": "0.0007095",
+      "liquidity_usd": 146240.6,
+      "volume_24h": 71271.24,
+      "change_24h": 7.04,
+      "trades_24h": 31634,
+      "age_hours": 5872,
+      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+      "market_cap": 707184,
       "strategies": [
         "baseline"
       ]
@@ -91,14 +74,14 @@
       "name": "Baby Zoge",
       "symbol": "BABYZOGE",
       "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
-      "price_usd": "0.0001177",
-      "liquidity_usd": 29870.5,
-      "volume_24h": 39821.98,
-      "change_24h": 30.14,
-      "trades_24h": 1490,
-      "age_hours": 64,
+      "price_usd": "0.0001001",
+      "liquidity_usd": 27456.88,
+      "volume_24h": 34613.25,
+      "change_24h": 23.81,
+      "trades_24h": 9915,
+      "age_hours": 70,
       "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
-      "market_cap": 113717,
+      "market_cap": 96684,
       "strategies": [
         "baseline"
       ]

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29 22:47 UTC",
-  "scanned": 43,
-  "passed": 3,
+  "updated": "2026-12-30 03:16 UTC",
+  "scanned": 47,
+  "passed": 4,
   "rejection_reasons": {
-    "low liquidity": 34,
+    "low liquidity": 37,
+    "thin liquidity vs market cap": 14,
     "too new": 37,
-    "thin liquidity vs market cap": 12,
-    "low volume": 3,
+    "low volume": 4,
     "few trades": 1
   },
   "rules": [
@@ -42,30 +42,46 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003442",
-      "liquidity_usd": 215833.7,
-      "volume_24h": 44586.96,
-      "change_24h": 6.64,
-      "trades_24h": 542,
-      "age_hours": 2020,
+      "price_usd": "0.003509",
+      "liquidity_usd": 217961.4,
+      "volume_24h": 49508.58,
+      "change_24h": 16.83,
+      "trades_24h": 519,
+      "age_hours": 2025,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3243965,
+      "market_cap": 3306651,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "three.ws",
-      "symbol": "three",
-      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "price_usd": "0.0007095",
-      "liquidity_usd": 146240.6,
-      "volume_24h": 71271.24,
-      "change_24h": 7.04,
-      "trades_24h": 31634,
-      "age_hours": 5872,
-      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-      "market_cap": 707184,
+      "name": "looksmax.org",
+      "symbol": "LOOKSMAX",
+      "address": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+      "price_usd": "0.0001650",
+      "liquidity_usd": 48963.32,
+      "volume_24h": 74589.99,
+      "change_24h": -15.15,
+      "trades_24h": 1245,
+      "age_hours": 3330,
+      "url": "https://dexscreener.com/solana/awiirvwxxrjxmdrmdzk3dbxj73zfmsqgk5pcp5zf8uw8",
+      "market_cap": 157620,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "PepePad",
+      "symbol": "PEPAD",
+      "address": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe",
+      "price_usd": "0.0002939",
+      "liquidity_usd": 35335.56,
+      "volume_24h": 10137.66,
+      "change_24h": -5.51,
+      "trades_24h": 10504,
+      "age_hours": 141,
+      "url": "https://dexscreener.com/solana/5q6p8ocuwhdubjqdbakcospwznefd6qzzv9cy8mycdsb",
+      "market_cap": 293901,
       "strategies": [
         "baseline"
       ]
@@ -74,14 +90,14 @@
       "name": "Baby Zoge",
       "symbol": "BABYZOGE",
       "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
-      "price_usd": "0.0001001",
-      "liquidity_usd": 27456.88,
-      "volume_24h": 34613.25,
-      "change_24h": 23.81,
-      "trades_24h": 9915,
-      "age_hours": 70,
+      "price_usd": "0.0001124",
+      "liquidity_usd": 29404.3,
+      "volume_24h": 34974.44,
+      "change_24h": 7.67,
+      "trades_24h": 22096,
+      "age_hours": 74,
       "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
-      "market_cap": 96684,
+      "market_cap": 108571,
       "strategies": [
         "baseline"
       ]

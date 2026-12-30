@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30 11:06 UTC",
-  "scanned": 47,
+  "updated": "2026-12-30 18:27 UTC",
+  "scanned": 48,
   "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 41,
+    "low liquidity": 45,
     "too new": 40,
-    "thin liquidity vs market cap": 12,
-    "low volume": 5
+    "thin liquidity vs market cap": 15,
+    "low volume": 4
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -38,49 +38,49 @@
   },
   "candidates": [
     {
-      "name": "looksmax.org",
-      "symbol": "LOOKSMAX",
-      "address": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
-      "price_usd": "0.0001376",
-      "liquidity_usd": 45064.95,
-      "volume_24h": 82313.51,
-      "change_24h": -23.5,
-      "trades_24h": 1513,
-      "age_hours": 3338,
-      "url": "https://dexscreener.com/solana/awiirvwxxrjxmdrmdzk3dbxj73zfmsqgk5pcp5zf8uw8",
-      "market_cap": 131468,
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003928",
+      "liquidity_usd": 230891.94,
+      "volume_24h": 72542.46,
+      "change_24h": 16.64,
+      "trades_24h": 658,
+      "age_hours": 2040,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3702220,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "PepePad",
-      "symbol": "PEPAD",
-      "address": "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe",
-      "price_usd": "0.0002790",
-      "liquidity_usd": 34786.53,
-      "volume_24h": 10832.5,
-      "change_24h": -0.89,
-      "trades_24h": 12453,
-      "age_hours": 149,
-      "url": "https://dexscreener.com/solana/5q6p8ocuwhdubjqdbakcospwznefd6qzzv9cy8mycdsb",
-      "market_cap": 279017,
+      "name": "Kabuto",
+      "symbol": "KABUTO",
+      "address": "A9E2AopuG56LWYiXsvGLLTcLjUjQ539PY6k5Fhfepump",
+      "price_usd": "0.0003209",
+      "liquidity_usd": 80508.63,
+      "volume_24h": 36454.23,
+      "change_24h": 45.04,
+      "trades_24h": 472,
+      "age_hours": 9526,
+      "url": "https://dexscreener.com/solana/gbsngtqldq6afv7a4jv6enhz6vhrdzgnc1e45dekqc1l",
+      "market_cap": 320952,
       "strategies": [
         "baseline"
       ]
     },
     {
-      "name": "Spoderman Fidel",
-      "symbol": "FIDEL",
-      "address": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
-      "price_usd": "0.0001107",
-      "liquidity_usd": 25585.41,
-      "volume_24h": 465424.81,
-      "change_24h": -49.5,
-      "trades_24h": 14158,
-      "age_hours": 31,
-      "url": "https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79",
-      "market_cap": 105279,
+      "name": "Baby Zoge",
+      "symbol": "BABYZOGE",
+      "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+      "price_usd": "0.0001193",
+      "liquidity_usd": 31419.44,
+      "volume_24h": 52297.61,
+      "change_24h": 6.79,
+      "trades_24h": 45895,
+      "age_hours": 90,
+      "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
+      "market_cap": 115264,
       "strategies": [
         "baseline"
       ]

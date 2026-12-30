@@ -1,12 +1,14 @@
 {
-  "updated": "2026-12-30 18:27 UTC",
-  "scanned": 48,
-  "passed": 3,
+  "updated": "2026-12-30 23:55 UTC",
+  "scanned": 44,
+  "passed": 6,
   "rejection_reasons": {
-    "low liquidity": 45,
-    "too new": 40,
-    "thin liquidity vs market cap": 15,
-    "low volume": 4
+    "low liquidity": 34,
+    "too new": 33,
+    "thin liquidity vs market cap": 11,
+    "buys but no sells": 1,
+    "low volume": 4,
+    "few trades": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -41,30 +43,64 @@
       "name": "Cartoon Money",
       "symbol": "CBUCKS",
       "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003928",
-      "liquidity_usd": 230891.94,
-      "volume_24h": 72542.46,
-      "change_24h": 16.64,
-      "trades_24h": 658,
-      "age_hours": 2040,
+      "price_usd": "0.003672",
+      "liquidity_usd": 223202.25,
+      "volume_24h": 95543.6,
+      "change_24h": 6.68,
+      "trades_24h": 827,
+      "age_hours": 2045,
       "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3702220,
+      "market_cap": 3460720,
       "strategies": [
         "baseline"
+      ]
+    },
+    {
+      "name": "three.ws",
+      "symbol": "three",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "price_usd": "0.001186",
+      "liquidity_usd": 191751.45,
+      "volume_24h": 515825.8,
+      "change_24h": 75.95,
+      "trades_24h": 29276,
+      "age_hours": 5897,
+      "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+      "market_cap": 1182405,
+      "strategies": [
+        "baseline",
+        "medium_risk"
+      ]
+    },
+    {
+      "name": "ZOGE",
+      "symbol": "ZOGE",
+      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "price_usd": "0.001909",
+      "liquidity_usd": 106200.35,
+      "volume_24h": 68617.15,
+      "change_24h": 10.61,
+      "trades_24h": 37965,
+      "age_hours": 553,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+      "market_cap": 1909029,
+      "strategies": [
+        "baseline",
+        "medium_risk"
       ]
     },
     {
       "name": "Kabuto",
       "symbol": "KABUTO",
       "address": "A9E2AopuG56LWYiXsvGLLTcLjUjQ539PY6k5Fhfepump",
-      "price_usd": "0.0003209",
-      "liquidity_usd": 80508.63,
-      "volume_24h": 36454.23,
-      "change_24h": 45.04,
-      "trades_24h": 472,
-      "age_hours": 9526,
+      "price_usd": "0.0003095",
+      "liquidity_usd": 80206.05,
+      "volume_24h": 40800.52,
+      "change_24h": 43.46,
+      "trades_24h": 598,
+      "age_hours": 9531,
       "url": "https://dexscreener.com/solana/gbsngtqldq6afv7a4jv6enhz6vhrdzgnc1e45dekqc1l",
-      "market_cap": 320952,
+      "market_cap": 309572,
       "strategies": [
         "baseline"
       ]
@@ -73,14 +109,30 @@
       "name": "Baby Zoge",
       "symbol": "BABYZOGE",
       "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
-      "price_usd": "0.0001193",
-      "liquidity_usd": 31419.44,
-      "volume_24h": 52297.61,
-      "change_24h": 6.79,
-      "trades_24h": 45895,
-      "age_hours": 90,
+      "price_usd": "0.0001446",
+      "liquidity_usd": 35411.35,
+      "volume_24h": 59619.26,
+      "change_24h": 49.97,
+      "trades_24h": 49860,
+      "age_hours": 95,
       "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
-      "market_cap": 115264,
+      "market_cap": 139682,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
+      "name": "mimbo",
+      "symbol": "mimbo",
+      "address": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+      "price_usd": "0.0001712",
+      "liquidity_usd": 30256.83,
+      "volume_24h": 777107.25,
+      "change_24h": 146,
+      "trades_24h": 19904,
+      "age_hours": 27,
+      "url": "https://dexscreener.com/solana/gfwecnvyvhpfzhf5yevpdpj18uzkdxxvuqhugbv3ig3d",
+      "market_cap": 166067,
       "strategies": [
         "baseline"
       ]

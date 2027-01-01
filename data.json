@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01 08:55 UTC",
-  "scanned": 49,
-  "passed": 4,
+  "updated": "2027-01-01 17:10 UTC",
+  "scanned": 52,
+  "passed": 3,
   "rejection_reasons": {
-    "low liquidity": 45,
+    "low liquidity": 48,
     "too new": 40,
+    "low volume": 10,
     "thin liquidity vs market cap": 19,
-    "low volume": 6,
-    "few trades": 2
+    "few trades": 4
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,66 +39,50 @@
   },
   "candidates": [
     {
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003532",
+      "liquidity_usd": 219016.13,
+      "volume_24h": 33194.78,
+      "change_24h": -0.46,
+      "trades_24h": 474,
+      "age_hours": 2087,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3328823,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.002163",
-      "liquidity_usd": 116369.07,
-      "volume_24h": 100586.06,
-      "change_24h": 1.58,
-      "trades_24h": 25598,
-      "age_hours": 586,
+      "price_usd": "0.001966",
+      "liquidity_usd": 111893.79,
+      "volume_24h": 76294.87,
+      "change_24h": -7.68,
+      "trades_24h": 28902,
+      "age_hours": 595,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 2163501,
+      "market_cap": 1965918,
       "strategies": [
         "baseline",
         "medium_risk"
       ]
     },
     {
-      "name": "Live Until 2027",
-      "symbol": "2027",
-      "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-      "price_usd": "0.0003354",
-      "liquidity_usd": 53882.34,
-      "volume_24h": 810905.48,
-      "change_24h": -56.45,
-      "trades_24h": 16487,
-      "age_hours": 101,
-      "url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
-      "market_cap": 322449,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "Lunarians",
-      "symbol": "LUNARIANS",
-      "address": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
-      "price_usd": "0.00009308",
-      "liquidity_usd": 27442.72,
-      "volume_24h": 24517.78,
-      "change_24h": 56.68,
-      "trades_24h": 393,
-      "age_hours": 27,
-      "url": "https://dexscreener.com/solana/ehz7z9shhuvt1ugektsbws5nxo4rrzxnivdqt4tnxtyf",
-      "market_cap": 92929,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
       "name": "UNRUG",
       "symbol": "UNRUG",
       "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
-      "price_usd": "0.0001807",
-      "liquidity_usd": 27226.29,
-      "volume_24h": 26959.55,
-      "change_24h": 16.9,
-      "trades_24h": 927,
-      "age_hours": 617,
+      "price_usd": "0.0001900",
+      "liquidity_usd": 28112.19,
+      "volume_24h": 41235.72,
+      "change_24h": 11.84,
+      "trades_24h": 990,
+      "age_hours": 625,
       "url": "https://dexscreener.com/solana/eqoazygpp64ypuik5rnrcuynbia5cvbpmp2mze1psmtd",
-      "market_cap": 170028,
+      "market_cap": 178815,
       "strategies": [
         "baseline"
       ]

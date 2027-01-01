@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01 17:10 UTC",
+  "updated": "2027-01-01 22:45 UTC",
   "scanned": 52,
-  "passed": 3,
+  "passed": 1,
   "rejection_reasons": {
-    "low liquidity": 48,
-    "too new": 40,
-    "low volume": 10,
-    "thin liquidity vs market cap": 19,
+    "low liquidity": 49,
+    "too new": 42,
+    "thin liquidity vs market cap": 18,
+    "low volume": 9,
     "few trades": 4
   },
   "rules": [
@@ -39,50 +39,17 @@
   },
   "candidates": [
     {
-      "name": "Cartoon Money",
-      "symbol": "CBUCKS",
-      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "price_usd": "0.003532",
-      "liquidity_usd": 219016.13,
-      "volume_24h": 33194.78,
-      "change_24h": -0.46,
-      "trades_24h": 474,
-      "age_hours": 2087,
-      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-      "market_cap": 3328823,
-      "strategies": [
-        "baseline"
-      ]
-    },
-    {
-      "name": "ZOGE",
-      "symbol": "ZOGE",
-      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001966",
-      "liquidity_usd": 111893.79,
-      "volume_24h": 76294.87,
-      "change_24h": -7.68,
-      "trades_24h": 28902,
-      "age_hours": 595,
-      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1965918,
-      "strategies": [
-        "baseline",
-        "medium_risk"
-      ]
-    },
-    {
       "name": "UNRUG",
       "symbol": "UNRUG",
       "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
-      "price_usd": "0.0001900",
-      "liquidity_usd": 28112.19,
-      "volume_24h": 41235.72,
-      "change_24h": 11.84,
-      "trades_24h": 990,
-      "age_hours": 625,
+      "price_usd": "0.0001717",
+      "liquidity_usd": 26368.91,
+      "volume_24h": 43034.5,
+      "change_24h": 0.8,
+      "trades_24h": 1003,
+      "age_hours": 631,
       "url": "https://dexscreener.com/solana/eqoazygpp64ypuik5rnrcuynbia5cvbpmp2mze1psmtd",
-      "market_cap": 178815,
+      "market_cap": 161590,
       "strategies": [
         "baseline"
       ]

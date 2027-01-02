@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-02 03:08 UTC",
-  "scanned": 53,
+  "updated": "2027-01-02 10:24 UTC",
+  "scanned": 35,
   "passed": 1,
   "rejection_reasons": {
-    "low liquidity": 51,
-    "too new": 41,
-    "thin liquidity vs market cap": 22,
-    "low volume": 7,
-    "few trades": 3
+    "low liquidity": 33,
+    "too new": 31,
+    "thin liquidity vs market cap": 16,
+    "low volume": 2,
+    "unknown age": 1
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -42,14 +42,14 @@
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001620",
-      "liquidity_usd": 97270.68,
-      "volume_24h": 59308.07,
-      "change_24h": -15.99,
-      "trades_24h": 28038,
-      "age_hours": 605,
+      "price_usd": "0.001389",
+      "liquidity_usd": 88063.7,
+      "volume_24h": 89054.96,
+      "change_24h": -35.47,
+      "trades_24h": 27721,
+      "age_hours": 612,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1620391,
+      "market_cap": 1389799,
       "strategies": [
         "baseline",
         "medium_risk"

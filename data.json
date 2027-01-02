@@ -1,13 +1,12 @@
 {
-  "updated": "2027-01-02 10:24 UTC",
-  "scanned": 35,
-  "passed": 1,
+  "updated": "2027-01-02 16:59 UTC",
+  "scanned": 40,
+  "passed": 2,
   "rejection_reasons": {
-    "low liquidity": 33,
-    "too new": 31,
-    "thin liquidity vs market cap": 16,
-    "low volume": 2,
-    "unknown age": 1
+    "low liquidity": 36,
+    "too new": 35,
+    "thin liquidity vs market cap": 11,
+    "low volume": 2
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,17 +38,33 @@
   },
   "candidates": [
     {
+      "name": "Cartoon Money",
+      "symbol": "CBUCKS",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "price_usd": "0.003643",
+      "liquidity_usd": 222584.35,
+      "volume_24h": 58634.05,
+      "change_24h": 3.04,
+      "trades_24h": 542,
+      "age_hours": 2110,
+      "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+      "market_cap": 3433309,
+      "strategies": [
+        "baseline"
+      ]
+    },
+    {
       "name": "ZOGE",
       "symbol": "ZOGE",
       "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "price_usd": "0.001389",
-      "liquidity_usd": 88063.7,
-      "volume_24h": 89054.96,
-      "change_24h": -35.47,
-      "trades_24h": 27721,
-      "age_hours": 612,
+      "price_usd": "0.001522",
+      "liquidity_usd": 91797.78,
+      "volume_24h": 98487.94,
+      "change_24h": -21.8,
+      "trades_24h": 27910,
+      "age_hours": 618,
       "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-      "market_cap": 1389799,
+      "market_cap": 1522658,
       "strategies": [
         "baseline",
         "medium_risk"

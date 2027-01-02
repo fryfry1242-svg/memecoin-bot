@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01 22:45 UTC",
-  "scanned": 52,
+  "updated": "2027-01-02 03:08 UTC",
+  "scanned": 53,
   "passed": 1,
   "rejection_reasons": {
-    "low liquidity": 49,
-    "too new": 42,
-    "thin liquidity vs market cap": 18,
-    "low volume": 9,
-    "few trades": 4
+    "low liquidity": 51,
+    "too new": 41,
+    "thin liquidity vs market cap": 22,
+    "low volume": 7,
+    "few trades": 3
   },
   "rules": [
     "Liquidity of at least $25,000 (money sitting in the trading pool)",
@@ -39,19 +39,20 @@
   },
   "candidates": [
     {
-      "name": "UNRUG",
-      "symbol": "UNRUG",
-      "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
-      "price_usd": "0.0001717",
-      "liquidity_usd": 26368.91,
-      "volume_24h": 43034.5,
-      "change_24h": 0.8,
-      "trades_24h": 1003,
-      "age_hours": 631,
-      "url": "https://dexscreener.com/solana/eqoazygpp64ypuik5rnrcuynbia5cvbpmp2mze1psmtd",
-      "market_cap": 161590,
+      "name": "ZOGE",
+      "symbol": "ZOGE",
+      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "price_usd": "0.001620",
+      "liquidity_usd": 97270.68,
+      "volume_24h": 59308.07,
+      "change_24h": -15.99,
+      "trades_24h": 28038,
+      "age_hours": 605,
+      "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+      "market_cap": 1620391,
       "strategies": [
-        "baseline"
+        "baseline",
+        "medium_risk"
       ]
     }
   ]
